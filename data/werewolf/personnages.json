@@ -14,7 +14,10 @@
       "Dans l’Umbra, elle apparaît sous la forme de deux silhouettes qui ne se regardent pas."
     ],
     "illustration": "images/abigail-walker.png",
-    "source": "Abigail_Walker_Nuit-qui-Brise.jpeg"
+    "source": "Abigail_Walker_Nuit-qui-Brise.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Derek Holloway",
@@ -31,7 +34,10 @@
       "Dans l’Umbra, son ombre semble se briser en plusieurs fragments."
     ],
     "illustration": "images/derek-holloway.png",
-    "source": "Derek_Holloway_Griffe-de-Poussiere.jpeg"
+    "source": "Derek_Holloway_Griffe-de-Poussiere.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Grain-de-Sel",
@@ -49,7 +55,10 @@
       "Dans l’Umbra, sa silhouette évoque de l’encre mouvante et des traces de paroles."
     ],
     "illustration": "images/grain-de-sel.png",
-    "source": "Dossier_Grain-de-Sel_sous_lorage.jpeg"
+    "source": "Dossier_Grain-de-Sel_sous_lorage.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Nadia Brooks",
@@ -66,7 +75,10 @@
       "Dans l’Umbra, sa présence évoque deux berges qui se rejoignent."
     ],
     "illustration": "images/nadia-brooks.png",
-    "source": "Dossier_Nadia_Brooks_gardienne_des_rives.jpeg"
+    "source": "Dossier_Nadia_Brooks_gardienne_des_rives.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Evan Miller",
@@ -84,7 +96,10 @@
       "Pour l’instant, Evan n’a ni nom garou ni meute attitrée. Il préfère encore sa forme humaine."
     ],
     "illustration": "images/evan-miller.png",
-    "source": "Dossier_dEvan_Miller_louveteau_arpenteur.jpeg"
+    "source": "Dossier_dEvan_Miller_louveteau_arpenteur.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Cassie B.",
@@ -101,7 +116,10 @@
       "Dans l’Umbra, elle apparaît sous les traits d’une louve translucide."
     ],
     "illustration": "images/cassie-b.png",
-    "source": "Dossier_de_Cassie_B._dans_lUmbra.jpeg"
+    "source": "Dossier_de_Cassie_B._dans_lUmbra.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Jackie Lin",
@@ -118,7 +136,10 @@
       "Dans l’Umbra, son apparence évoque un masque brisé derrière lequel se déplace une ombre mouvante."
     ],
     "illustration": "images/jackie-lin.png",
-    "source": "Dossier_de_Jackie_Lin_a_Beacon.jpeg"
+    "source": "Dossier_de_Jackie_Lin_a_Beacon.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Lame-Fermée",
@@ -135,7 +156,10 @@
       "Dans l’Umbra, sa silhouette paraît pétrifiée."
     ],
     "illustration": "images/lame-fermee.png",
-    "source": "Dossier_de_Lame-Fermee_Traqueurs_des_Tempetes.jpeg"
+    "source": "Dossier_de_Lame-Fermee_Traqueurs_des_Tempetes.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Égide-de-Cendre",
@@ -153,7 +177,10 @@
       "Autour de son cou, il porte un ancien talisman retrouvé dans les ruines du Tombeau de la Voix Noire. Cette relique, forgée par un ancêtre dont le nom est perdu, résonne avec la mémoire des anciens et renforce sa détermination."
     ],
     "illustration": "images/egide-de-cendre.png",
-    "source": "Egide-de-Cendre_Kilian_Storm.jpeg"
+    "source": "Egide-de-Cendre_Kilian_Storm.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Elias Reed",
@@ -170,7 +197,10 @@
       "Dans l’Umbra, de la mousse apparaît au creux de ses mains."
     ],
     "illustration": "images/elias-reed.png",
-    "source": "Elias_Reed_artisan_des_esprits.jpeg"
+    "source": "Elias_Reed_artisan_des_esprits.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Lena Mercer",
@@ -187,7 +217,10 @@
       "Pour l’instant, Lena n’a ni nom garou ni meute attitrée. Elle découvre progressivement les usages du Sept de l’Étreinte Silencieuse."
     ],
     "illustration": "images/lena-mercer.png",
-    "source": "Fiche_de_Lena_Mercer_gardienne_du_Grand_Cerf.jpeg"
+    "source": "Fiche_de_Lena_Mercer_gardienne_du_Grand_Cerf.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Gabriel Cho",
@@ -204,7 +237,10 @@
       "Dans l’Umbra, sa présence évoque des lignes de cuivre entrecoupées de jeunes pousses."
     ],
     "illustration": "images/gabriel-cho.png",
-    "source": "Gabriel_Cho_Defait-les-Nuds.jpeg"
+    "source": "Gabriel_Cho_Defait-les-Nuds.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Garde-les-Petits",
@@ -221,7 +257,10 @@
       "Dans l’Umbra, il apparaît sous les traits d’un loup immobile devant un terrier."
     ],
     "illustration": "images/garde-les-petits.png",
-    "source": "Garde-les-Petits_gardien_des_tanieres.jpeg"
+    "source": "Garde-les-Petits_gardien_des_tanieres.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Hurle-Longtemps",
@@ -238,7 +277,10 @@
       "Dans l’Umbra, elle apparaît sous les traits d’une louve auréolée d’échos rouges."
     ],
     "illustration": "images/hurle-longtemps.png",
-    "source": "Hurle-Longtemps_memoire_des_morts.jpeg"
+    "source": "Hurle-Longtemps_memoire_des_morts.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Hurle-aux-Racines",
@@ -254,7 +296,10 @@
       "Au sein des Veilleurs de la Fracture, il porte une part de la mémoire de leur voyage. Sélène écoute volontiers ses récits, tandis que Porte-Vérité les trouve parfois troublants. Ses paroles invitent à chercher ce que les lieux conservent encore, même lorsque leur histoire paraît perdue."
     ],
     "illustration": "images/hurle-aux-racines.png",
-    "source": "Hurle-aux-Racines_gardien_des_chants_oublies.jpeg"
+    "source": "Hurle-aux-Racines_gardien_des_chants_oublies.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Joanie Bell",
@@ -271,7 +316,10 @@
       "Dans l’Umbra, sa présence évoque une eau qui contourne une pierre."
     ],
     "illustration": "images/joanie-bell.png",
-    "source": "Joanie_Bell_gardienne_des_rivieres.jpeg"
+    "source": "Joanie_Bell_gardienne_des_rivieres.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Mara Keene",
@@ -288,7 +336,10 @@
       "Dans l’Umbra, elle apparaît sous les traits d’une louve aux pattes gainées de racines."
     ],
     "illustration": "images/mara-keene.png",
-    "source": "Mara_Keene_gardienne_de_la_foret.jpeg"
+    "source": "Mara_Keene_gardienne_de_la_foret.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Miriam Reyes",
@@ -305,7 +356,10 @@
       "Dans l’Umbra, sa présence évoque un chœur muet."
     ],
     "illustration": "images/miriam-reyes.png",
-    "source": "Miriam_Reyes_Main-Voilee.jpeg"
+    "source": "Miriam_Reyes_Main-Voilee.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Nuée-de-Mots",
@@ -322,7 +376,10 @@
       "Dans l’Umbra, sa silhouette grésille, comme un image dont le signal peine à se stabiliser."
     ],
     "illustration": "images/nuee-de-mots.png",
-    "source": "Nuee-de-Mots_les_voix_des_glyphes.jpeg"
+    "source": "Nuee-de-Mots_les_voix_des_glyphes.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Owen Price",
@@ -339,7 +396,10 @@
       "Dans l’Umbra, de jeunes feuilles apparaissent au bord de ses pas."
     ],
     "illustration": "images/owen-price.png",
-    "source": "Owen_Price_Jardinier_des_Racines_du_Beton.jpeg"
+    "source": "Owen_Price_Jardinier_des_Racines_du_Beton.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Piste-de-Pluie",
@@ -356,7 +416,10 @@
       "Dans l’Umbra, ses empreintes se remplissent d’une eau limpide."
     ],
     "illustration": "images/piste-de-pluie.png",
-    "source": "Piste-de-Pluie_sous_lorage.jpeg"
+    "source": "Piste-de-Pluie_sous_lorage.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Souvenir-d’Avant",
@@ -373,7 +436,10 @@
       "Dans l’Umbra, son plumage noir semble porter une multitude d’étoiles."
     ],
     "illustration": "images/souvenir-davant.png",
-    "source": "Souvenir-dAvant_messager_des_brumes.jpeg"
+    "source": "Souvenir-dAvant_messager_des_brumes.jpeg",
+    "categories": [
+      "Entités"
+    ]
   },
   {
     "nom": "Tessa Wardell",
@@ -390,7 +456,10 @@
       "Dans l’Umbra, une buée lumineuse apparaît au rythme de son rire."
     ],
     "illustration": "images/tessa-wardell.png",
-    "source": "Tessa_Wardell_au_Caern_silencieux.jpeg"
+    "source": "Tessa_Wardell_au_Caern_silencieux.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Trace-du-Vrai-Croc",
@@ -407,7 +476,10 @@
       "La griffe fossilisée qu’il porte au cou vient du Tombeau de la Voix Noire. Chez lui, elle n’a rien d’un trophée : c’est un rappel. File-d’Ombre bénéficie d’une confiance rare de sa part, tandis que Litanie-Rompue sent sur elle sa vigilance tranquille, jamais hostile, toujours éveillée. Dans l’Umbra, son pelage semble mêlé de pierre et de mousse, comme si la forêt elle-même avait décidé de lui prêter mémoire et patience."
     ],
     "illustration": "images/trace-du-vrai-croc.png",
-    "source": "Trace-du-Vrai-Croc.jpeg"
+    "source": "Trace-du-Vrai-Croc.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Traverse-le-Murmure",
@@ -424,7 +496,10 @@
       "Dans l’Umbra, sa silhouette devient grise et ses traces apparaissent avec un léger retard."
     ],
     "illustration": "images/traverse-le-murmure.png",
-    "source": "Traverse-le-Murmure_Veilleur_des_Chemins.jpeg"
+    "source": "Traverse-le-Murmure_Veilleur_des_Chemins.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Adrien Valmont",
@@ -442,7 +517,10 @@
       "Depuis, sans l’avouer publiquement, il guide Caleb sur le chemin de la responsabilité et de la sagesse. Il ne cherche pas à en faire son héritier, mais le premier d’une génération capable de redéfinir ce que signifie être Croc d’Argent."
     ],
     "illustration": "images/adrien-valmont.png",
-    "source": "adrien_valmont_fr.jpeg"
+    "source": "adrien_valmont_fr.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Cerbéra",
@@ -458,7 +536,10 @@
       "Avec CJ (Porte-Vérité), elle se montre particulièrement exigeante. Bien qu’il soit un Croc d’Argent à part entière, il ne descend pas d’une des anciennes lignées illustres de la tribu. À ses yeux, cette absence d’héritage impose un devoir supplémentaire : bâtir sa légitimité par ses actes plutôt que par son nom."
     ],
     "illustration": "images/cerbera.png",
-    "source": "cerbera_.jpeg"
+    "source": "cerbera_.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Coquet",
@@ -474,7 +555,10 @@
       "Il préfère souvent la forme Lupus, où il dit retrouver la vérité des instincts et le lien le plus pur avec Gaïa."
     ],
     "illustration": "images/coquet.png",
-    "source": "coquet.jpeg"
+    "source": "coquet.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Éclat du Tonnerre",
@@ -491,7 +575,10 @@
       "Malgré leur bannissement, leur intervention décisive contre les forces d’Alaric a rappelé à tous qu’ils n’avaient jamais renoncé à leur serment envers Gaïa."
     ],
     "illustration": "images/eclat-du-tonnerre.png",
-    "source": "eclat_du_tonnerre_.jpeg"
+    "source": "eclat_du_tonnerre_.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Larmes-Étoilées",
@@ -509,7 +596,10 @@
       "Les esprits du souvenir viennent naturellement vers elle, attirés par la mémoire qu’elle porte et par le respect infini qu’elle accorde à ceux qui ont combattu avant nous."
     ],
     "illustration": "images/larmes-etoilees.png",
-    "source": "larmes_etoilees_.jpeg"
+    "source": "larmes_etoilees_.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Morgan",
@@ -525,7 +615,10 @@
       "Avec Carmen, il partage une compréhension instinctive de cette Umbra moderne. Il ne lui enseigne pas des réponses, mais une manière d’écouter ce qui se cache entre les lignes. Les anciens disent que lorsqu’il disparaît plusieurs semaines, il revient toujours avec un avertissement... et qu’il finit invariablement par se révéler juste."
     ],
     "illustration": "images/morgan.png",
-    "source": "morgan.jpeg"
+    "source": "morgan.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Murmure-de-Glace",
@@ -544,7 +637,10 @@
       "Ceux qui cherchent des réponses la trouvent rarement bavarde. Mais ceux qui savent écouter repartent toujours changés."
     ],
     "illustration": "images/murmure-de-glace.png",
-    "source": "murmure_de_glace.jpeg"
+    "source": "murmure_de_glace.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Taches de Pourpre Sombre",
@@ -560,7 +656,10 @@
       "Il encourage les plus jeunes à remettre les certitudes en question, mais exige d’eux qu’ils connaissent d’abord l’histoire de ceux qui les ont précédés."
     ],
     "illustration": "images/taches-de-pourpre-sombre.png",
-    "source": "taches_de_pourpre_sombre.jpeg"
+    "source": "taches_de_pourpre_sombre.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Trois Tranches de Vérités",
@@ -578,7 +677,10 @@
       "Sa présence est une épreuve autant qu’une protection. Il porte les mémoires que le Sept lui a confiées, et défend le Cairn contre ceux qui voudraient en pervertir le sens."
     ],
     "illustration": "images/trois-tranches-de-verites.png",
-    "source": "trois_tranches_de_verites_.jpeg"
+    "source": "trois_tranches_de_verites_.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Vent Carmin",
@@ -594,7 +696,10 @@
       "Elle est également la mentor de Voix du Cercle (Samuel). Elle voit en lui un Philodox capable d’apaiser les conflits sans renoncer aux traditions, mais ses enseignements sont exigeants : elle attend de lui qu’il apprenne à rendre des décisions justes, même lorsqu’elles blessent."
     ],
     "illustration": "images/vent-carmin.png",
-    "source": "vent_carmin.jpeg"
+    "source": "vent_carmin.jpeg",
+    "categories": [
+      "Garous"
+    ]
   },
   {
     "nom": "Voix du Silence",
@@ -612,6 +717,365 @@
       "Leur retour lors de l’assaut contre le Sept d’Alaric fut la première fois que la majorité des Garous les revoyait depuis leur exil."
     ],
     "illustration": "images/voix-du-silence.png",
-    "source": "voix_du_silence.jpeg"
+    "source": "voix_du_silence.jpeg",
+    "categories": [
+      "Garous"
+    ]
+  },
+  {
+    "nom": "Nellie Grant",
+    "alias": null,
+    "categories": [
+      "Attaches",
+      "Entourage proche"
+    ],
+    "nature": "Humaine",
+    "relation_avec_CJ": "Compagne de CJ, attache.",
+    "historique": "Étudie l'art et aime la photographie. Elle a repris sa relation avec CJ après sa libération de l'esprit qui la possédait. Elle a accepté d'emménager avec lui.",
+    "perception_CJ": "CJ aime la femme qu'il a découverte après sa libération. Leur accord sur les secrets de CJ ne dispense pas celui-ci d'être honnête.",
+    "sources": "Bible de Nellie ; journal, prologue et annexes de la partie 2",
+    "illustration": null
+  },
+  {
+    "nom": "June Malory",
+    "alias": null,
+    "categories": [
+      "Attaches",
+      "Entourage proche"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Amie de longue date, attache.",
+    "historique": "Les familles Jordan et Malory se connaissent depuis longtemps. CJ a longtemps éprouvé des sentiments amoureux pour June, sans construire la relation qu'il imaginait.",
+    "perception_CJ": "Son bien-être compte toujours pour CJ, qui a choisi de construire sa vie avec Nellie.",
+    "sources": "Répertoire des personnages secondaires ; journal, annexes de la partie 2",
+    "illustration": null
+  },
+  {
+    "nom": "Elijah Jordan",
+    "alias": null,
+    "categories": [
+      "Famille",
+      "Entourage proche"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Petit frère de CJ.",
+    "historique": "Quinze ans, lycéen, studieux, aime le football américain. Il est proche de son frère et ressent la pression de ses parents.",
+    "perception_CJ": "CJ est très fier de lui.",
+    "sources": "Bible d'Elijah",
+    "illustration": null
+  },
+  {
+    "nom": "Milton Jordan",
+    "alias": null,
+    "categories": [
+      "Famille"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Père de CJ et Elijah.",
+    "historique": "Associé à l'entreprise familiale. Il envisageait pour CJ des études puis une entrée progressive dans l'entreprise ; CJ a suivi une autre voie.",
+    "perception_CJ": "CJ peut ressentir ses décisions comme contraignantes.",
+    "sources": "Répertoire des personnages secondaires",
+    "illustration": null
+  },
+  {
+    "nom": "Élisabeth Jordan",
+    "alias": null,
+    "categories": [
+      "Famille"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Mère de CJ et Elijah.",
+    "historique": "Présente dans la vie familiale et sportive de ses fils. Elle s'inquiète des changements de CJ depuis l'accident et souhaite qu'il assume davantage de responsabilités.",
+    "perception_CJ": null,
+    "sources": "Répertoire des personnages secondaires",
+    "illustration": null
+  },
+  {
+    "nom": "Astrid Van Heller",
+    "alias": null,
+    "categories": [
+      "Entourage proche"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Mère de Nellie.",
+    "historique": "CJ la connaissait de vue au lycée. Ils ont échangé lors de l'anniversaire de Nellie ; Astrid lui a exprimé ses réserves après avoir vu sa fille souffrir.",
+    "perception_CJ": "CJ comprend ses réserves et souhaite avant tout que Nellie aille bien.",
+    "sources": "Répertoire des personnages secondaires ; journal, anniversaire de Nellie",
+    "illustration": null
+  },
+  {
+    "nom": "Charles Grant",
+    "alias": null,
+    "categories": [
+      "Entourage proche"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Père de Nellie.",
+    "historique": "Vit à New York. Divorcé d'Astrid, il garde des contacts avec sa fille. Les échanges personnels avec CJ restent peu documentés.",
+    "perception_CJ": null,
+    "sources": "Répertoire des personnages secondaires ; bible de Nellie",
+    "illustration": null
+  },
+  {
+    "nom": "Éléonore",
+    "alias": null,
+    "categories": [
+      "Entourage proche",
+      "Connaissances"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Meilleure amie de Nellie.",
+    "historique": "Prend des photographies et a participé à l'organisation de l'anniversaire surprise de Nellie avec CJ.",
+    "perception_CJ": "CJ rapporte avec humour leurs échanges pendant les préparatifs.",
+    "sources": "Répertoire des personnages secondaires ; journal, 10 et 11 octobre",
+    "illustration": null
+  },
+  {
+    "nom": "Carmen",
+    "alias": null,
+    "categories": [
+      "Garous",
+      "Meute",
+      "Entourage proche"
+    ],
+    "nature": "Garou",
+    "relation_avec_CJ": "Meilleure amie de CJ, entourage de meute.",
+    "historique": "Étudie à Beacon. Ses compétences techniques et d'investigation aident régulièrement le groupe.",
+    "perception_CJ": "CJ admire ses capacités et la considère comme une amie proche.",
+    "sources": "Répertoire du monde surnaturel ; journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Samuel",
+    "alias": "Voix du Cercle",
+    "categories": [
+      "Garous",
+      "Meute"
+    ],
+    "nature": "Garou",
+    "relation_avec_CJ": "Ami et compagnon de meute.",
+    "historique": "Présent dès les premières missions. Apporte des connaissances et des capacités d'apaisement.",
+    "perception_CJ": "CJ apprécie sa stabilité et son savoir sans arrogance.",
+    "sources": "Répertoire du monde surnaturel ; fiche Vent Carmin",
+    "illustration": null
+  },
+  {
+    "nom": "Hanna",
+    "alias": null,
+    "categories": [
+      "Meute",
+      "Entourage proche"
+    ],
+    "nature": "Ancienne Garou",
+    "relation_avec_CJ": "Compagne d'armes de CJ.",
+    "historique": "Après son enlèvement et son sauvetage, Vent Carmin annonce qu'un rituel lui a arraché son loup de façon irréversible. Elle est vivante à la fin de cet épisode.",
+    "perception_CJ": "CJ s'inquiète de son sort et cherche à l'aider.",
+    "sources": "Répertoire du monde surnaturel ; journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Sélène",
+    "alias": null,
+    "categories": [
+      "Garous",
+      "Meute"
+    ],
+    "nature": "Garou",
+    "relation_avec_CJ": "Entourage de meute.",
+    "historique": "Rencontrée lors d'une crise liée au Caern. Intervient sur des questions spirituelles et de purification.",
+    "perception_CJ": "La relation commence dans la tension et évolue au fil des épreuves.",
+    "sources": "Répertoire du monde surnaturel",
+    "illustration": null
+  },
+  {
+    "nom": "Joshua",
+    "alias": "Ombre morte",
+    "categories": [
+      "Garous",
+      "Meute"
+    ],
+    "nature": "Garou",
+    "relation_avec_CJ": "Entourage de meute.",
+    "historique": "Présenté comme nouveau venu le 3 août. Descend du loup et possède un excellent flair.",
+    "perception_CJ": "CJ regrette de ne pas avoir pu mieux l'accueillir.",
+    "sources": "Répertoire du monde surnaturel ; journal, 3 août",
+    "illustration": null
+  },
+  {
+    "nom": "Maddie",
+    "alias": null,
+    "categories": [
+      "Garous",
+      "Connaissances"
+    ],
+    "nature": "Garou",
+    "relation_avec_CJ": "Nouvelle venue au Caern.",
+    "historique": "Rencontrée le 20 octobre à l'usine. Commence sa formation et pousse son premier hurlement le 21 octobre. Son intégration à la meute n'est pas actée à la fin du prologue.",
+    "perception_CJ": "CJ la trouve exaspérante mais reconnaît ses capacités.",
+    "sources": "Répertoire du monde surnaturel ; journal, 20 et 21 octobre",
+    "illustration": null
+  },
+  {
+    "nom": "Caleb Jordan",
+    "alias": "CJ",
+    "categories": [
+      "Garous",
+      "Meute"
+    ],
+    "nature": "Garou",
+    "relation_avec_CJ": "Personnage de référence.",
+    "historique": "Sociable, charismatique et joueur ; ancien quarterback au lycée. Protecteur envers ses proches, il assume des responsabilités de commandement.",
+    "perception_CJ": "Cherche à protéger les siens sans les mettre en danger et à limiter la violence.",
+    "sources": "Bible de CJ",
+    "illustration": null
+  },
+  {
+    "nom": "Coach Douglas",
+    "alias": null,
+    "categories": [
+      "Connaissances"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Entraîneur de football de CJ.",
+    "historique": "A autorisé CJ à reprendre les entraînements avec l'équipe, sans lui promettre une place.",
+    "perception_CJ": null,
+    "sources": "Journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Léonie",
+    "alias": null,
+    "categories": [
+      "Connaissances"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Amie de Nellie.",
+    "historique": "Présente à l'anniversaire de Nellie, où elle discute avec Samuel.",
+    "perception_CJ": null,
+    "sources": "Journal, anniversaire de Nellie",
+    "illustration": null
+  },
+  {
+    "nom": "Viktor Debian",
+    "alias": null,
+    "categories": [
+      "Connaissances",
+      "Enquêtes"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Proche de l'entourage de la meute.",
+    "historique": "Identifié avec Marjorie Keller parmi les proches surveillés. La meute intervient ensuite autour de Viktor lors d'un rituel.",
+    "perception_CJ": null,
+    "sources": "Journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Marjorie Keller",
+    "alias": null,
+    "categories": [
+      "Connaissances",
+      "Enquêtes"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Proche de l'entourage de la meute.",
+    "historique": "Identifiée parmi les proches surveillés. Samuel l'appelle pour prendre de ses nouvelles. Son lien exact reste à préciser.",
+    "perception_CJ": null,
+    "sources": "Journal, prologue ; répertoire du monde surnaturel",
+    "illustration": null
+  },
+  {
+    "nom": "Allison Kells",
+    "alias": null,
+    "categories": [
+      "Adversaires",
+      "Enquêtes"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Scientifique associée à Epsilon.",
+    "historique": "Sœur de Tobias Kells. La meute la recherche ; son appartement est vide et elle ne s'est plus rendue au travail depuis des mois au moment de cette enquête.",
+    "perception_CJ": "CJ l'associe à la Tisseuse et éprouve une forte colère depuis Epsilon et l'épisode de la fillette.",
+    "sources": "Journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Tobias Kells",
+    "alias": null,
+    "categories": [
+      "Enquêtes"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Militaire, frère d'Allison Kells.",
+    "historique": "Rencontré lors de l'embuscade en forêt. Lors d'une enquête ultérieure, il affirme ne plus travailler avec les personnes recherchées et ne rien savoir.",
+    "perception_CJ": null,
+    "sources": "Journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Lily Marceau",
+    "alias": null,
+    "categories": [
+      "Enquêtes"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Capitaine du groupe militaire rencontré en forêt.",
+    "historique": "Hanna et Sélène participent à sa protection lors d'une attaque. Elle apparaît ensuite sur une image retrouvée par Carmen ; elle a travaillé avec Tobias.",
+    "perception_CJ": null,
+    "sources": "Journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Sasha",
+    "alias": null,
+    "categories": [
+      "Adversaires",
+      "Entités"
+    ],
+    "nature": "Esprit du Ver",
+    "relation_avec_CJ": "Entité ayant possédé Nellie.",
+    "historique": "Un esprit sort de Nellie lors de sa purification au Caern et Marcheur sur glace le chasse. Les actes de Sasha ne doivent pas être attribués à Nellie.",
+    "perception_CJ": "CJ craignait de perdre Nellie lors de la purification.",
+    "sources": "Journal, prologue ; bible de Nellie",
+    "illustration": null
+  },
+  {
+    "nom": "Mémoire du Serment",
+    "alias": null,
+    "categories": [
+      "Entités",
+      "Meute"
+    ],
+    "nature": "Totem",
+    "relation_avec_CJ": "Totem de la meute.",
+    "historique": "Se manifeste sous la forme d'une fleur dans une clairière, après un rituel de purification. La meute y confie ses rêves et ses inquiétudes.",
+    "perception_CJ": "CJ l'associe à leur histoire commune et au lien entre les membres de la meute.",
+    "sources": "Répertoire du monde surnaturel ; journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Léo",
+    "alias": "El Diablo",
+    "categories": [
+      "Entités",
+      "Connaissances"
+    ],
+    "nature": null,
+    "relation_avec_CJ": "Frère décédé de Sélène.",
+    "historique": "Léo et El Diablo désignent la même personne. Sa nature exacte et les circonstances de son décès restent à préciser.",
+    "perception_CJ": null,
+    "sources": "Répertoire du monde surnaturel",
+    "illustration": null
+  },
+  {
+    "nom": "Esprit de l’Hudson",
+    "alias": null,
+    "categories": [
+      "Entités"
+    ],
+    "nature": "Esprit",
+    "relation_avec_CJ": "Interlocuteur spirituel de la meute.",
+    "historique": "Consulté dans l'Umbra au cours d'enquêtes ; demande notamment des émotions en échange.",
+    "perception_CJ": null,
+    "sources": "Journal, prologue",
+    "illustration": null
   }
 ]
