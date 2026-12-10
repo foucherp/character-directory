@@ -1104,5 +1104,15 @@
     "perception_CJ": "CJ considère le marché comme un recul tactique et reste profondément marqué par le prix humain de la victoire.",
     "sources": "Journal de campagne de Caleb Jordan, prologue, épisode de Nexaltech ; précision du joueur",
     "illustration": null
+  },
+  {
+    "nom": "Ethan Van Heller",
+    "alias": null,
+    "categories": [
+      "Entourage proche"
+    ],
+    "role": "Oncle maternel de Nellie",
+    "historique": "Frère d’Astrid Van Heller et oncle maternel de Nellie. Il réside à New York.",
+    "relation_avec_CJ": "Oncle de sa compagne."
   }
 ]
