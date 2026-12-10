@@ -832,7 +832,7 @@
   },
   {
     "nom": "Carmen",
-    "alias": null,
+    "alias": "ECHO-7",
     "categories": [
       "Garous",
       "Meute",
@@ -842,7 +842,7 @@
     "relation_avec_CJ": "Meilleure amie de CJ, entourage de meute.",
     "historique": "Étudie à Beacon. Ses compétences techniques et d'investigation aident régulièrement le groupe.",
     "perception_CJ": "CJ admire ses capacités et la considère comme une amie proche.",
-    "sources": "Répertoire du monde surnaturel ; journal, prologue",
+    "sources": "Répertoire du monde surnaturel ; journal, prologue ; nom garou confirmé par le joueur",
     "illustration": null
   },
   {
@@ -875,7 +875,7 @@
   },
   {
     "nom": "Sélène",
-    "alias": null,
+    "alias": "Voile de Cendre",
     "categories": [
       "Garous",
       "Meute"
@@ -884,7 +884,7 @@
     "relation_avec_CJ": "Entourage de meute.",
     "historique": "Rencontrée lors d'une crise liée au Caern. Intervient sur des questions spirituelles et de purification.",
     "perception_CJ": "La relation commence dans la tension et évolue au fil des épreuves.",
-    "sources": "Répertoire du monde surnaturel",
+    "sources": "Répertoire du monde surnaturel ; nom garou confirmé par le joueur",
     "illustration": null
   },
   {
@@ -1079,6 +1079,20 @@
     "historique": "Consulté dans l'Umbra au cours d'enquêtes ; demande notamment des émotions en échange.",
     "perception_CJ": null,
     "sources": "Journal, prologue",
+    "illustration": null
+  },
+  {
+    "nom": "Lady Wave",
+    "alias": null,
+    "categories": [
+      "Entités"
+    ],
+    "nature": "Esprit de la Tisseuse",
+    "relation_avec_CJ": "Interlocutrice de la meute lors de l’occupation du Caern.",
+    "historique": "A occupé la projection du Caern dans l’Umbra. Avec l’aide de Sélène, la meute a négocié son départ en échange de la purification de son ancien repère, contaminé par le Ver. Après les événements de l’ancienne usine Nexaltech, Lady Wave a quitté le Caern.",
+    "statut": "A quitté le Caern ; situation ultérieure non établie.",
+    "perception_CJ": "CJ considère le marché comme un recul tactique et reste profondément marqué par le prix humain de la victoire.",
+    "sources": "Journal de campagne de Caleb Jordan, prologue, épisode de Nexaltech ; précision du joueur",
     "illustration": null
   }
 ]
