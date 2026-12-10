@@ -17,3 +17,6 @@ Installation : Safari iOS > Partager > Sur l'écran d'accueil ; Chrome Android >
 ## Association automatique des portraits (v0.4.2)
 
 Déposer les images dans le dossier `images/` situé à côté du JSON de la campagne. Pour les fiches sans portrait explicite, l'application recherche automatiquement un fichier dont le nom correspond au nom du personnage en minuscules, sans accents, avec des tirets à la place des espaces et de la ponctuation. Extensions acceptées : PNG, JPG, JPEG, WebP, AVIF et GIF. Exemple : `Éléonore` → `eleonore.jpeg`. Une association explicite dans le JSON reste prioritaire. En cas de noms identiques après normalisation, une association explicite est requise. Les portraits trouvés sont stockés localement lors de la synchronisation, sans modification du JSON distant.
+
+## Galerie individuelle (v0.5.3)
+La visionneuse ne change jamais de contact. Pour ajouter plusieurs photos, déposer le portrait principal `nellie-grant.jpeg`, puis `nellie-grant-2.jpeg`, `nellie-grant-3.png`, etc., sans sauter de numéro (jusqu'à 30). On peut également déclarer les chemins dans le tableau `photos` du personnage. Les commandes de navigation sont masquées lorsqu'une seule photo est disponible.
