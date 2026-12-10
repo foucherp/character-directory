@@ -3,5 +3,10 @@
     "id": "werewolf",
     "title": "Werewolf",
     "file": "data/werewolf/personnages.json"
+  },
+  {
+    "id": "shadowrun",
+    "title": "Shadowrun",
+    "file": "data/shadowrun/personnages.json"
   }
 ]

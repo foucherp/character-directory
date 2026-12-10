@@ -1,0 +1,824 @@
+[
+  {
+    "id": "common:14a00ce0-e975-41bb-8b14-4750c4daacdc",
+    "nom": "Nia",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Infirmière",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Humaine",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/a2e0a2032b2cf7a24504d7f5.jpeg"
+  },
+  {
+    "id": "common:2954df9b-c324-4144-8ac7-03c63b882406",
+    "nom": "Grin",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Ganger",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Orc",
+    "affiliation": "Halloweeners",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/8e77e8ad60dd08b8879b72ad.jpeg"
+  },
+  {
+    "id": "common:3d021e8e-6769-4719-a787-ddc028fe75b9",
+    "nom": "Sal Okonkwo",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Cuisinier",
+    "alias": [],
+    "identite_civile": "Sal Okonkwo",
+    "metatype": "Orc",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/ed1f14e04b7720173b9f0032.jpeg"
+  },
+  {
+    "id": "common:416b38c5-9b54-454b-9f8c-589f173e3fc3",
+    "nom": "Tomas Reed",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Tech",
+    "alias": [],
+    "identite_civile": "Tomas Reed",
+    "metatype": "Humain",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/e1c601915968cd2b7c3e49a3.jpeg"
+  },
+  {
+    "id": "common:55bfd9c1-0f66-4c2c-bda1-a9dfe4669aaf",
+    "nom": "Kimo",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Ancien Ganger",
+    "alias": [],
+    "identite_civile": "Inconnu",
+    "metatype": "Humain",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/3f1f5be0fcb9d9da841e6892.jpeg"
+  },
+  {
+    "id": "common:6a9ca937-a036-453c-90ce-566a8ac33719",
+    "nom": "Mara Voss",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Médecin",
+    "alias": [],
+    "identite_civile": "Mara Voss",
+    "metatype": "Elfe",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/b9276fe2361b770c94553120.jpeg"
+  },
+  {
+    "id": "common:892316ca-d756-43fd-b93f-45b16122421f",
+    "nom": "Lena Morales",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Intendance",
+    "alias": [
+      "Lena"
+    ],
+    "identite_civile": "Lena Morales",
+    "metatype": "Humain",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/c9b1010437cb2addd7f95654.jpeg"
+  },
+  {
+    "id": "common:8e14054f-168b-4830-ad3f-a20181d852ac",
+    "nom": "Milo",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Gamin / Tech",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Orc",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/d945ae1d478e0749a125262e.jpeg"
+  },
+  {
+    "id": "common:a43d2f34-68b5-496d-90f2-65da40e0296e",
+    "nom": "Wick",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Ganger",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Humaine",
+    "affiliation": "Halloweeners",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/e262537635884348f26d44a2.jpeg"
+  },
+  {
+    "id": "common:ace267eb-0b11-4cb7-a366-e64a78d8e236",
+    "nom": "Cinder Jack",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Ganger",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Humain",
+    "affiliation": "Halloweeners",
+    "statut": "Actif",
+    "description": "Voyant, insolant, insupportable",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/6312fce6493f5877cc0aba99.jpeg"
+  },
+  {
+    "id": "common:b431d4bc-0ec1-40e3-83b6-fbc37a587743",
+    "nom": "Old Keegan",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Médecin",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Nain",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/28f3c0b051500a3b69d8b56e.jpeg"
+  },
+  {
+    "id": "common:ca22583f-7f19-4dba-b628-8c07ed4d3241",
+    "nom": "Arun Bell",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Infirmier",
+    "alias": [],
+    "identite_civile": "Arun Bell",
+    "metatype": "Humain",
+    "affiliation": "Hôpital St Jude",
+    "statut": "actif",
+    "description": "Si le courage avait un visage, ça ne serait pas celui d'Arun. Il est amoureux de Nia.",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/bbe93d656ecf2b5c4bcaace2.jpeg"
+  },
+  {
+    "id": "common:cassandra",
+    "nom": "Cassandra",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Fixer",
+    "alias": [
+      "Cassou"
+    ],
+    "metatype": "Humain",
+    "affiliation": "Inconnue",
+    "statut": "Actif",
+    "description": "Fixer raffinée et professionnelle, Cassandra a notamment confié un contrat à l'équipe.\nSelon certaines informations, elle aurait autrefois travaillé pour une corporation, peut-être comme avocate. Elle aurait ensuite disparu pendant deux ans avant de refaire surface dans les Ombres.\nElle exerce son activité de fixer depuis environ quatre ans, travaillant très majoritairement avec le milieu des shadowrunners.",
+    "premiere_apparition": "VESPER_002",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/bbc64f7596cc587b3ee37aa2.jpeg"
+  },
+  {
+    "id": "common:d21a052c-d17f-462d-a0bf-321bcdf52928",
+    "nom": "Jeremy",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Secrétaire particulier",
+    "alias": [],
+    "identite_civile": "Inconnu",
+    "metatype": "Humain",
+    "affiliation": "Cassandra",
+    "statut": "Actif",
+    "episode": "03 - Gimme shelter",
+    "illustration": "images/a6feb04fbabac407bd34a06b.jpeg"
+  },
+  {
+    "id": "common:s01e00-al-azir",
+    "nom": "Al Azir",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Sécurité du Golden Lotus",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/0766efbda5ba60da14b6c203.jpeg"
+  },
+  {
+    "id": "common:s01e00-andrew",
+    "nom": "Andrew",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueur",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/14a9b7556f3cebe05d13e234.jpeg"
+  },
+  {
+    "id": "common:s01e00-aranduin",
+    "nom": "Aranduin",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueur",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/8577e7a1b18a49387becdbb0.jpeg"
+  },
+  {
+    "id": "common:s01e00-bob",
+    "nom": "Bob",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueur",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/4994c99b0edc45de08e59a01.jpeg"
+  },
+  {
+    "id": "common:s01e00-gordon",
+    "nom": "Gordon",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueur",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/ac5cc901aa3254780a0b24ba.jpeg"
+  },
+  {
+    "id": "common:s01e00-lauren",
+    "nom": "Lauren",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueuse",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/9baf5e4d1eb5c6d89ebf08ea.jpeg"
+  },
+  {
+    "id": "common:s01e00-lexxxi",
+    "nom": "Lexxxi",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueuse",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/2879a83e3523b9cf1cc98280.jpeg"
+  },
+  {
+    "id": "common:s01e00-loretta",
+    "nom": "Loretta",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Dealer de partie",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/37185b83fae2188289248eac.jpeg"
+  },
+  {
+    "id": "common:s01e00-mr-johnson-1",
+    "nom": "Mr Johnson",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Fixer",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/e2821731159220ea04384d3a.jpeg"
+  },
+  {
+    "id": "common:s01e00-nagaoka",
+    "nom": "Nagaoka",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueur",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/ac52b73bfc137b81723c50fc.jpeg"
+  },
+  {
+    "id": "common:s01e00-taki",
+    "nom": "Taki",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Sécurité du Golden Lotus",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/4b41e0293638fb4e9b7145ff.jpeg"
+  },
+  {
+    "id": "common:s01e00-teresa",
+    "nom": "Teresa",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Joueuse",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/67e83846be7336119698ebcb.jpeg"
+  },
+  {
+    "id": "common:s01e00-unknown-1",
+    "nom": "Unknown",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Yakuza",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/6c255b3cbd826c7242b6a5c6.jpeg"
+  },
+  {
+    "id": "common:s01e00-zhang-wei",
+    "nom": "Zhang Wei",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Patron du Golden Lotus",
+    "episode": "00 - Ace of spades",
+    "illustration": "images/38882c32d74ca798472d458f.jpeg"
+  },
+  {
+    "id": "common:s01e01-big-tonton",
+    "nom": "Big Tonton",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Membre des Barons Samedi",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/4669cc32bfd8ef63b5b5b564.jpeg"
+  },
+  {
+    "id": "common:s01e01-hendrix",
+    "nom": "Hendrix",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Fixer",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/302954dc72bda65e8c61be12.jpeg"
+  },
+  {
+    "id": "common:s01e01-jill-mclaren",
+    "nom": "Jill McLaren",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Infirmière",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/814e427f581e867d10bde923.jpeg"
+  },
+  {
+    "id": "common:s01e01-john-lavander",
+    "nom": "John Lavander",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Infirmier",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/41346d2d6129aa750549d6da.jpeg"
+  },
+  {
+    "id": "common:s01e01-malefice",
+    "nom": "Malefice",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Ex Membre des Barons Samedi",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/2712a370cd6f3c1e45557ee3.jpeg"
+  },
+  {
+    "id": "common:s01e01-unknown-2",
+    "nom": "Le cardinal",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Gérant de l'Hôpital St Jude",
+    "alias": [],
+    "identite_civile": "Inconnue",
+    "metatype": "Humain",
+    "affiliation": "Hôpital St Jude",
+    "statut": "Actif",
+    "description": "Une connaissance proche de Cassandra. Il a construit un hôpital bénévole dans les Barrens.",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/cff664db1f4ce748e7209aa7.jpeg"
+  },
+  {
+    "id": "common:s01e01-unknown-2-1",
+    "nom": "Unknown 2",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Unknown",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/c3a3269dd27e5d4789d77d81.jpeg"
+  },
+  {
+    "id": "common:s01e01-unknown-3-1",
+    "nom": "Unknown 3",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Complice de Maléfice",
+    "episode": "01 - Sympathy for the devil",
+    "illustration": "images/121f9e33d7f41af18117dd93.jpeg"
+  },
+  {
+    "id": "common:s01e02-marisol-vega",
+    "nom": "Marisol Vega",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Gérante de la salle de jeu Yakusa",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/e6db4538bb0618c34b822cdc.jpeg"
+  },
+  {
+    "id": "common:s01e02-mori",
+    "nom": "Mori",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Inspecteur",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/da7a5274d84192e4115f79bf.jpeg"
+  },
+  {
+    "id": "common:s01e02-mr-johnson-2",
+    "nom": "Mr Johnson",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Fixer",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/171058e655cd682e72d3091f.jpeg"
+  },
+  {
+    "id": "common:s01e02-unknown-1",
+    "nom": "Unknown 1",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Shadowrunner",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/9246f8140837ca358b26c17d.jpeg"
+  },
+  {
+    "id": "common:s01e02-unknown-2-2",
+    "nom": "Unknown 2",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Shadowrunner",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/4e17dfb893b7ce38dd734fd3.jpeg"
+  },
+  {
+    "id": "common:s01e02-unknown-3-2",
+    "nom": "Unknown 3",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Shadowrunner",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/49d7d9c8011d52cd9c479f80.jpeg"
+  },
+  {
+    "id": "common:s01e02-unknown-4",
+    "nom": "Unknown 4",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Shadowrunner",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/52dd377724fcf30d770deffd.jpeg"
+  },
+  {
+    "id": "common:s01e02-unknown-5",
+    "nom": "Unknown 5",
+    "categories": [
+      "Contacts communs"
+    ],
+    "role": "Shadowrunner",
+    "episode": "02 - Don't fear the reaper",
+    "illustration": "images/3c47b8ad1ff9813360cbbcd9.jpeg"
+  },
+  {
+    "id": "contact:3cc32f2c-6693-4d8f-9088-532af30ea3e7",
+    "nom": "Barrel",
+    "categories": [
+      "Contacts Plurk"
+    ],
+    "role": "Vendeur de drones",
+    "alias": [],
+    "metatype": "Nain",
+    "reseau": 4,
+    "loyaute": 4,
+    "illustration": "images/3fbc5e71dd90fdd5058d2f31.jpeg"
+  },
+  {
+    "id": "contact:a368820f-54d3-4c81-a29f-7da0ea13305b",
+    "nom": "Derdra D.A Anderson",
+    "categories": [
+      "Contacts Silk"
+    ],
+    "role": "Fixer",
+    "identite_civile": "Derdra Anderson",
+    "metatype": "Humaine",
+    "affiliation": "Réseau des ombres",
+    "statut": "Active",
+    "description": "Derdra « D.A » Anderson est une fixeuse influente de Seattle, disposant d'un vaste réseau dans les milieux corporatistes et clandestins.\n\nFemme noire d'une quarantaine d'années, elle porte de longues dreadlocks ornées de bijoux métalliques, des tatouages visibles et des vêtements en cuir noir aux détails bordeaux. Ses implants cybernétiques restent discrets.\n\nElle a rencontré Silk en 2070. Impressionnée par son professionnalisme, elle l'a intégrée à son réseau. Depuis, leur collaboration s'est transformée en une véritable relation de confiance.",
+    "reseau": 7,
+    "loyaute": 6,
+    "illustration": "images/c65c25a98c33cf5be6787403.png"
+  },
+  {
+    "id": "contact:a37bb380-17af-48f4-9341-b25042b90e04",
+    "nom": "Delgado",
+    "categories": [
+      "Contacts Plurk"
+    ],
+    "role": "Garagiste",
+    "alias": [],
+    "metatype": "Ork",
+    "description": "Mécanicien et électronicien très compétent.",
+    "reseau": 3,
+    "loyaute": 5,
+    "illustration": "images/dcadc69e88560f7b9fab4bdc.jpeg"
+  },
+  {
+    "id": "contact:ash",
+    "nom": "Ash",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Personne à charge",
+    "alias": [
+      "Ethan"
+    ],
+    "identite_civile": "Ethan Mizuhara (nom d'usage ; identité d'origine inconnue)",
+    "metatype": "Humain",
+    "affiliation": "Ancien sujet expérimental de Kagamori Biosystems",
+    "statut": "Sous la protection de Vesper",
+    "description": "Ash est un ancien sujet expérimental de Kagamori Biosystems. Éveillé, il était destiné à devenir le résultat d'un programme de recherche dont les objectifs exacts restent obscurs. Mais l'expérience n'a jamais produit les résultats escomptés.\nConsidéré comme un échec par ses créateurs, Ash avait été condamné à la destruction.\nLorsque Naoko et Ren ont organisé leur fuite, ils ont décidé de ne pas l'abandonner. Ash a ainsi échappé au sort qui l'attendait et découvert, pour la première fois, une existence qui ne soit pas entièrement dictée par les protocoles d'un laboratoire.\nSon identité véritable demeure inconnue. Après son évasion, il a adopté le nom de famille de Naoko, Mizuhara, ainsi qu'un prénom américain, Ethan. Il reste néanmoins connu sous le surnom d'Ash.\nAujourd'hui, il vit discrètement chez Vesper, aux côtés de Naoko. Ren assure leur protection et dissimule leur présence à son entourage, y compris à Aya.",
+    "illustration": "images/cee8e7531f38d78b9779f24d.jpeg"
+  },
+  {
+    "id": "contact:b3772e26-9c3a-429a-9974-9222d948f96a",
+    "nom": "Djina",
+    "categories": [
+      "Contacts Plurk"
+    ],
+    "role": "SoftMarket",
+    "alias": [],
+    "metatype": "Humaine",
+    "reseau": 3,
+    "loyaute": 4,
+    "illustration": "images/36df70227e215e6cea931478.jpeg"
+  },
+  {
+    "id": "contact:coldline",
+    "nom": "Coldline",
+    "categories": [
+      "Contacts Silk"
+    ],
+    "role": "Decker",
+    "identite_civile": "Kairouan Tanaka",
+    "metatype": "Humain",
+    "affiliation": "Indépendant",
+    "statut": "Actif",
+    "description": "Kaito « Coldline » Tanaka est un ancien spécialiste en cyberdéfense de Mitsuhama, reconverti en courtier en informations. Il dispose d'un vaste réseau de hackers et d'informateurs, lui permettant d'accéder aux données les plus sensibles des corporations.\n\nD'origine japonaise, il présente une allure soignée, des cheveux noirs légèrement désordonnés et une barbe discrète.\nRéservé et méthodique, Coldline privilégie la précision à la conversation. Il a rencontré Silk en 2072, lors d'une extraction ayant mal tourné. Son intervention lui a permis d'échapper à un système de sécurité matriciel militaire.\nDepuis, ils entretiennent une collaboration régulière, fondée sur la confiance et l'échange d'informations.",
+    "reseau": 7,
+    "loyaute": 5,
+    "illustration": "images/6c618d8b78d965ff9dabd535.png"
+  },
+  {
+    "id": "contact:edward-hudson",
+    "nom": "Edward Hudson",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Armurier",
+    "alias": [
+      "Eddie",
+      "Edward"
+    ],
+    "identite_civile": "Edward Hudson",
+    "metatype": "Nain",
+    "affiliation": "Inconnue",
+    "statut": "Actif",
+    "description": "Edward Hudson est un vendeur d'armes auprès duquel Vesper s'approvisionne régulièrement. Fournisseur fiable et discret, il privilégie les relations commerciales efficaces et évite les questions superflues.\nVesper compte parmi ses bons clients. Leur relation repose sur une confiance professionnelle et une appréciation mutuelle de la discrétion.",
+    "reseau": 5,
+    "loyaute": 3,
+    "illustration": "images/bed78f3134d6fe934be43963.jpeg"
+  },
+  {
+    "id": "contact:hiroshi-takamura",
+    "nom": "Hiroshi Takamura",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Wakagashira-hosa / Lieutenant Yakuza",
+    "alias": [
+      "Hiro-san",
+      "Takamura"
+    ],
+    "identite_civile": "Hiroshi Takamura (高村 浩)",
+    "metatype": "Humain",
+    "affiliation": "Clan Shotozumi, Seattle",
+    "statut": "Actif",
+    "description": "Surnommé « Hiro-san », Hiroshi Takamura est un wakagashira-hosa, lieutenant du clan Shotozumi à Seattle. Élégant, cultivé et étonnamment chaleureux, il est grand amateur de whiskies japonais et possède une impressionnante collection de bouteilles rares. Il aime plaisanter, raconter des anecdotes et débattre pendant des heures des mérites respectifs du Yamazaki et du Hibiki.\nDerrière cette bonhomie se cache un lieutenant respecté, capable d'une froideur absolue lorsque les intérêts de son clan sont menacés. Il accorde une importance considérable à la loyauté, à la parole donnée et au respect.\nHiroshi a rencontré Vesper lors d'une dégustation improvisée dans un petit bar japonais de Seattle. Une discussion sur un whisky tourbé s'est prolongée jusqu'à la fermeture. Il apprécie la courtoisie de Ren, son calme et sa conception du Bushidō, et l'appelle affectueusement « Ren-kun ».\nDepuis, ils partagent régulièrement une bouteille et parlent rarement de leurs métiers. Hiroshi sait que Ren travaille dans les Ombres, mais ne lui pose aucune question indiscrète. Il peut lui apporter des renseignements sur le milieu criminel japonais, faciliter certaines rencontres ou intervenir discrètement en sa faveur.",
+    "reseau": 7,
+    "loyaute": 5,
+    "illustration": "images/0ddc72c8eb9fd8fddd535dc4.jpeg"
+  },
+  {
+    "id": "contact:ichida-takako",
+    "nom": "Ichida Takako",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Corpo",
+    "alias": [
+      "Ichida",
+      "Takako"
+    ],
+    "identite_civile": "Ichida Takako (市田 貴子)",
+    "metatype": "Elfe",
+    "affiliation": "Filiale de Shiawase",
+    "statut": "Active",
+    "description": "Ichida Takako travaille pour une filiale de Shiawase et dispose d'un vaste réseau de relations dans le milieu corporatiste.\nElle a rencontré Vesper dans un bar. Leur rencontre a débouché sur une courte liaison qui a pris fin sans pour autant rompre leur complicité. Depuis, ils continuent de se voir occasionnellement, entretenant une relation intime sans engagement sentimental. Ils apprécient la compagnie l'un de l'autre, sans chercher à donner davantage de sens à leur relation.",
+    "reseau": 5,
+    "loyaute": 6,
+    "illustration": "images/8d47142a8ae258ddca363232.jpeg"
+  },
+  {
+    "id": "contact:naoko-mizuhara",
+    "nom": "Naoko Mizuhara",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Scientifique / Personne à charge",
+    "alias": [
+      "Naoko"
+    ],
+    "identite_civile": "Naoko Mizuhara (水原 直子)",
+    "metatype": "Elfe",
+    "affiliation": "Anciennement Kagamori Biosystems (projet Gemini)",
+    "statut": "Active, sous la protection de Vesper",
+    "description": "Naoko Mizuhara est une scientifique elfe spécialisée dans l'étude de la métahumanité et des phénomènes magiques. Ancienne chercheuse chez Kagamori Biosystems, elle a participé au projet Gemini, un programme expérimental dont Ren et Aya Kagami étaient les sujets.\nPendant des années, elle les a observés, étudiés et côtoyés dans le cadre de ses recherches. Mais là où ses supérieurs ne voyaient que des sujets d'expérimentation, Naoko a progressivement reconnu deux enfants privés de liberté et d'avenir.\nPrise de compassion pour eux, elle a fini par prendre une décision qui allait bouleverser leurs existences : les aider à s'évader.\nAujourd'hui, Naoko vit discrètement chez Vesper, aux côtés d'Ash. Ren veille personnellement à leur sécurité et garde leur présence secrète, y compris auprès de sa propre sœur, Aya.",
+    "illustration": "images/a147c2598367c5587a83172c.jpeg"
+  },
+  {
+    "id": "contact:razor",
+    "nom": "Razor",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Ganger",
+    "identite_civile": "Inconnue",
+    "metatype": "Troll",
+    "affiliation": "Gang non identifié",
+    "statut": "Actif",
+    "description": "Razor est un ganger troll au tempérament particulièrement territorial. Sa première rencontre avec Vesper aurait pu très mal se terminer : Razor comptait corriger personnellement ce petit elfe qui avait eu l'audace de traverser son territoire.\nL'arrivée d'un gang rival changea cependant la situation. Malgré leur infériorité numérique, Vesper choisit de combattre aux côtés de Razor plutôt que de l'abandonner. Depuis cet affrontement, les deux hommes entretiennent une amitié aussi improbable que sincère.",
+    "reseau": 3,
+    "loyaute": 5,
+    "illustration": "images/1fa9b80e72c6ccb5c163595f.jpeg"
+  },
+  {
+    "id": "contact:yuki-stardust",
+    "nom": "Yuki Stardust",
+    "categories": [
+      "Contacts Vesper"
+    ],
+    "role": "Chanteuse de J-Pop",
+    "alias": [
+      "Yuki",
+      "Rushi",
+      "Hoshino Rushi"
+    ],
+    "identite_civile": "Hoshino Rūshī (星野 ルーシー)",
+    "metatype": "Elfe",
+    "affiliation": "Scène musicale underground",
+    "statut": "Active",
+    "description": "Yuki Stardust est une chanteuse de J-pop underground au style excentrique. Vesper l'a rencontrée au cours de ses nombreuses sorties en discothèque, alors qu'il découvrait une vie bien éloignée de celle qu'il avait connue jusque-là.\nIl l'a un jour débarrassée d'un stalker importun. Depuis, ils se connaissent, sans pour autant entretenir une relation particulièrement proche.",
+    "reseau": 2,
+    "loyaute": 2,
+    "illustration": "images/7699d4fbd9220c470f8ee815.jpeg"
+  },
+  {
+    "id": "team:hesperis",
+    "nom": "Hesperis",
+    "categories": [
+      "Shadowrunners"
+    ],
+    "role": "Magicien",
+    "identite_civile": "Inconnue",
+    "metatype": "Elfe",
+    "affiliation": "TEAM",
+    "statut": "Actif",
+    "description": "Magicien elfe, nouveau membre de l’équipe. Son parcours reste à découvrir.",
+    "illustration": "images/804adeb02ec8dbd0f1425e63.jpeg"
+  },
+  {
+    "id": "team:makoto",
+    "nom": "Makoto",
+    "categories": [
+      "Shadowrunners"
+    ],
+    "role": "Samouraï des rues",
+    "identite_civile": "Inconnue",
+    "metatype": "Ork",
+    "affiliation": "TEAM",
+    "statut": "Actif",
+    "description": "Samouraï des rues et membre de l'équipe de Vesper, Makoto est un combattant de peu de mots. Calme, efficace et fiable, il préfère agir plutôt que démontrer ses capacités. Lorsque la situation exige une intervention physique, il répond présent sans discours inutile. Son passé et son équipement restent à préciser.",
+    "premiere_apparition": "VESPER_002",
+    "illustration": "images/62d28a2b020dfa29ebf735a8.jpeg"
+  },
+  {
+    "id": "team:naphria",
+    "nom": "Naphria",
+    "categories": [
+      "Shadowrunners"
+    ],
+    "role": "Expert en démolition",
+    "identite_civile": "Inconnue",
+    "metatype": "Inconnu",
+    "affiliation": "TEAM",
+    "statut": "Active",
+    "description": "Naphria est une spécialiste des explosifs qui travaille régulièrement avec Vesper et son équipe.\n\nPrécise et réfléchie, elle maîtrise suffisamment son domaine pour employer la force nécessaire sans provoquer de dégâts superflus. Elle privilégie les interventions calculées plutôt que les démonstrations spectaculaires.\n\nPour Naphria, les explosifs sont avant tout des outils dont l'efficacité dépend de la manière dont on les utilise.",
+    "premiere_apparition": "VESPER_002",
+    "illustration": "images/0e255fb33657604aef5e6459.jpeg"
+  },
+  {
+    "id": "team:plurk",
+    "nom": "Plurk",
+    "categories": [
+      "Shadowrunners"
+    ],
+    "role": "Rigger",
+    "identite_civile": "Inconnue",
+    "metatype": "Troll",
+    "affiliation": "TEAM",
+    "statut": "Actif",
+    "description": "Plurk est un troll rigger qui travaille régulièrement aux côtés de Vesper et de son équipe.\n\nMéthodique, attentif et compétent, il possède une capacité particulièrement appréciable dans les Ombres : anticiper les difficultés avant qu'elles ne deviennent de véritables problèmes.\n\nMalgré son apparence imposante, Plurk se distingue avant tout par son sens de l'observation et sa réflexion.\n\nIl possède également un humour assez particulier, que Vesper juge discutable. Silk semble néanmoins trouver quelques ressemblances entre leurs deux façons de plaisanter.",
+    "premiere_apparition": "VESPER_002",
+    "illustration": "images/4b30c4cf08a0a0bb485c9508.jpeg"
+  },
+  {
+    "id": "team:silk",
+    "nom": "Silk",
+    "categories": [
+      "Shadowrunners"
+    ],
+    "role": "Face / Négociatrice",
+    "alias": [
+      "Aya",
+      "Onee-chan",
+      "Alyssa",
+      "Grande soeur"
+    ],
+    "identite_civile": "Alyssa Argent, Kagami Aya (鏡 綾)",
+    "metatype": "Elfe",
+    "affiliation": "TEAM",
+    "statut": "Active",
+    "description": "Négociatrice spécialisée dans la persuasion, les relations humaines et l'obtention d'informations. Sœur jumelle de Vesper, avec lequel elle forme un duo complémentaire.",
+    "premiere_apparition": "VESPER_001",
+    "illustration": "images/e32601860af6d8880593a364.jpeg"
+  },
+  {
+    "id": "team:vesper",
+    "nom": "Vesper",
+    "categories": [
+      "Shadowrunners"
+    ],
+    "role": "Gunman",
+    "identite_civile": "Kagami Ren (鏡 蓮)",
+    "metatype": "Elfe",
+    "affiliation": "TEAM",
+    "statut": "Actif",
+    "description": "Pistolero adepte spécialisé dans le combat armé et la protection rapprochée. Vesper privilégie la précision, la maîtrise de soi et l'efficacité plutôt que les démonstrations de force. Armé d'un Ares Predator VI, il suit un code d'honneur inspiré du Bushidō, qu'il s'efforce de respecter même dans les Ombres.\n\nCourtois, calme et particulièrement attentif à son apparence, il forme avec Silk, sa sœur jumelle, un duo aux compétences complémentaires. Là où elle privilégie la négociation, il intervient lorsque les arguments ne suffisent plus.",
+    "premiere_apparition": "VESPER_001",
+    "alias": "Ren / Kagami Ren",
+    "illustration": "images/5823f2031b357fa5f4af7dd6.jpeg"
+  }
+]
