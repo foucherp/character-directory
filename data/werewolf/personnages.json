@@ -734,7 +734,8 @@
     "historique": "Étudie l'art et aime la photographie. Elle a repris sa relation avec CJ après sa libération de l'esprit qui la possédait. Elle a accepté d'emménager avec lui.",
     "perception_CJ": "CJ aime la femme qu'il a découverte après sa libération. Leur accord sur les secrets de CJ ne dispense pas celui-ci d'être honnête.",
     "sources": "Bible de Nellie ; journal, prologue et annexes de la partie 2",
-    "illustration": "images/nellie-grant.jpeg"
+    "illustration": "images/nellie-grant.jpeg",
+    "favorite": true
   },
   {
     "nom": "June Malory",
