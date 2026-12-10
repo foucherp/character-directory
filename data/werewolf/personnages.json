@@ -1,0 +1,617 @@
+[
+  {
+    "nom": "Abigail Walker",
+    "alias": "Nuit-qui-Brise",
+    "auspice": "Ahroun",
+    "tribu": "Enfants de Gaïa",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Je me bats pour que les autres puissent vivre. Il faut savoir se rappeler pourquoi.",
+    "observations": [
+      "Au sein des Veilleurs de la Fracture, Abigail se distingue par sa discipline et son instinct protecteur. Une décision prise dans un Sept autoritaire au cours de leur voyage l’a profondément marquée. Elle en parle peu.",
+      "Sœur d’armes de Hanna, elle comprend la sensibilité de Samuel et entretient une relation de confiance avec Traverse-le-Murmure. Sa douceur ne retire rien à sa détermination lorsque les siens sont menacés.",
+      "Dans l’Umbra, elle apparaît sous la forme de deux silhouettes qui ne se regardent pas."
+    ],
+    "illustration": "images/abigail-walker.png",
+    "source": "Abigail_Walker_Nuit-qui-Brise.jpeg"
+  },
+  {
+    "nom": "Derek Holloway",
+    "alias": "Griffe-de-Poussière",
+    "auspice": "Ragabash",
+    "tribu": "Crocs d’Argent",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Les certitudes sont comme les machines. Il suffit parfois d’une pièce défectueuse pour que tout s’arrête.",
+    "observations": [
+      "Griffe-de-Poussière est revenu du voyage des Veilleurs de la Fracture changé par sa rencontre avec un esprit-machine à Detroit. Le gant d’argent cabossé qu’il porte rappelle cette épreuve, dont il parle peu.",
+      "Provocateur, Derek prend un plaisir manifeste à éprouver les convictions de ses interlocuteurs. Il se montre particulièrement hostile envers Porte-Vérité, tandis que les méthodes de Carmen éveillent chez lui une curiosité plus analytique.",
+      "Dans l’Umbra, son ombre semble se briser en plusieurs fragments."
+    ],
+    "illustration": "images/derek-holloway.png",
+    "source": "Derek_Holloway_Griffe-de-Poussiere.jpeg"
+  },
+  {
+    "nom": "Grain-de-Sel",
+    "alias": null,
+    "auspice": "Ragabash",
+    "tribu": "Seigneurs de l’Ombre",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Il suffit parfois d’une seule question pour faire tomber un trône. Encore faut-il que quelqu’un accepte de l’entendre.",
+    "observations": [
+      "Depuis le retour des Voix d’Avant, Grain-de-Sel accueille les grandes déclarations avec un sarcasme mordant. Le silence de Chant-des-Ancêtres a ébranlé sa confiance dans l’avenir de sa meute.",
+      "Il conteste volontiers Lame-Fermée, cherchant à la faire réagir lorsque le poids du passé semble l’immobiliser.",
+      "Face à Porte-Vérité, il se montre particulièrement incisif. Les convictions du jeune Alpha lui rappellent celles que les siens portaient autrefois. Il se demande ce qu’elles deviendront après une véritable défaite.",
+      "Dans l’Umbra, sa silhouette évoque de l’encre mouvante et des traces de paroles."
+    ],
+    "illustration": "images/grain-de-sel.png",
+    "source": "Dossier_Grain-de-Sel_sous_lorage.jpeg"
+  },
+  {
+    "nom": "Nadia Brooks",
+    "alias": "Rouvre-les-Rives",
+    "auspice": "Philodox",
+    "tribu": "Traqueurs des Tempêtes",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Une victoire se mesure à ce qui peut encore vivre après notre passage.",
+    "observations": [
+      "À la tête des Racines du Béton, Nadia organise la défense des milieux fragilisés. Pragmatique, elle sait écouter les habitants, même lorsque leurs convictions diffèrent des siennes. Elle mesure les victoires à ce qui a réellement été protégé.",
+      "Elle respecte Vent Carmin, mais n’hésite pas à rappeler les urgences écologiques lorsque les projets de la Nation mobilisent les forces du Sept.",
+      "Dans l’Umbra, sa présence évoque deux berges qui se rejoignent."
+    ],
+    "illustration": "images/nadia-brooks.png",
+    "source": "Dossier_Nadia_Brooks_gardienne_des_rives.jpeg"
+  },
+  {
+    "nom": "Evan Miller",
+    "alias": null,
+    "auspice": "Galliard",
+    "tribu": "Arpenteurs Silencieux",
+    "role": null,
+    "statut": "Louveteau",
+    "nature": null,
+    "citation": "Vous croyez qu’un jour, moi aussi, j’aurai une histoire qui mérite d’être racontée ?",
+    "observations": [
+      "Âgé de dix-huit ans, Evan a vécu son Premier Changement il y a quelques mois. Passionné de randonnée et de photographie, il découvre le monde des Garous avec un enthousiasme parfois difficile à contenir. Il apprend vite, pose beaucoup de questions et voudrait déjà accompagner les patrouilles.",
+      "Il connaît les Griffes du Serment à travers les récits qui circulent au Sept. Il aime écouter Crève-le-Silence et Rire-au-Froid, et rêve du jour où il trouvera sa place au sein d’une meute.",
+      "Son admiration ne l’empêche pas de poser des questions embarrassantes avec une sincérité désarmante.",
+      "Pour l’instant, Evan n’a ni nom garou ni meute attitrée. Il préfère encore sa forme humaine."
+    ],
+    "illustration": "images/evan-miller.png",
+    "source": "Dossier_dEvan_Miller_louveteau_arpenteur.jpeg"
+  },
+  {
+    "nom": "Cassie B.",
+    "alias": "Litanie-Rompue",
+    "auspice": "Théurge",
+    "tribu": "Enfants de Gaïa",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Il y a des paroles que l’on n’arrive plus à prononcer. Cela ne veut pas dire qu’elles ont cessé de compter.",
+    "observations": [
+      "Depuis son retour du Tombeau de la Voix Noire, Cassie porte sur elle les traces d’une Litanie partiellement effacée et ne se sépare guère de son carnet déchiré. L’épreuve l’a fragilisée, sans lui ôter son attention aux autres.",
+      "Parmi les Veilleurs du Sillon, elle prête une oreille particulière aux esprits blessés. Sa proximité avec Sélène tient à cette sensibilité commune. Avec File-d’Ombre, la tendresse se mêle volontiers à l’ironie.",
+      "Dans l’Umbra, elle apparaît sous les traits d’une louve translucide."
+    ],
+    "illustration": "images/cassie-b.png",
+    "source": "Dossier_de_Cassie_B._dans_lUmbra.jpeg"
+  },
+  {
+    "nom": "Jackie Lin",
+    "alias": "File-d’Ombre",
+    "auspice": "Ragabash",
+    "tribu": "Rongeurs d’Os",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Les gens protègent leurs secrets comme des trésors. Il suffit parfois de regarder ce qu’ils jettent.",
+    "observations": [
+      "Au sein des Veilleurs du Sillon, Jackie est rarement à court d’une remarque mordante. Derrière son ironie se cache pourtant une attention sincère aux autres, qu’elle préfère dissimuler sous une plaisanterie. Les dossiers qu’elle rassemble et les glyphes qu’elle trace témoignent d’un esprit vif, toujours à l’affût de ce que les autres négligent.",
+      "Elle aime éprouver les défenses de Carmen et veille à sa manière sur Sélène. Avec Cassie, les échanges ironiques laissent parfois entrevoir une tendresse plus discrète.",
+      "Dans l’Umbra, son apparence évoque un masque brisé derrière lequel se déplace une ombre mouvante."
+    ],
+    "illustration": "images/jackie-lin.png",
+    "source": "Dossier_de_Jackie_Lin_a_Beacon.jpeg"
+  },
+  {
+    "nom": "Lame-Fermée",
+    "alias": null,
+    "auspice": "Ahroun",
+    "tribu": "Traqueurs des Tempêtes",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "On peut revenir d’une bataille sans avoir réussi à ramener les siens.",
+    "observations": [
+      "Depuis le retour des Voix d’Avant, Lame-Fermée porte la responsabilité d’une meute que leur dernière expédition a profondément éprouvée. Leur totem, Chant-des-Ancêtres, s’est tu, et celle qui les conduit aujourd’hui semble encore chercher comment leur rendre une direction commune.",
+      "Guerrière taciturne, elle garde une ancienne dague et une cicatrice à l’épaule. Elle protège les siens davantage qu’elle ne les dirige. Hurle-Longtemps lui oppose parfois sa colère, tandis que Règne-pour-un-Souffle conteste volontiers son autorité.",
+      "Dans l’Umbra, sa silhouette paraît pétrifiée."
+    ],
+    "illustration": "images/lame-fermee.png",
+    "source": "Dossier_de_Lame-Fermee_Traqueurs_des_Tempetes.jpeg"
+  },
+  {
+    "nom": "Égide-de-Cendre",
+    "alias": "Kilian Storm",
+    "auspice": "Ahroun",
+    "tribu": "Crocs d’Argent",
+    "role": "Alpha de la meute des Veilleurs du Sillon",
+    "statut": "Veilleur",
+    "nature": null,
+    "citation": "La victoire ne se mendie pas, elle se mérite. Elle ne s’hérite pas, elle se conquiert. Je porte l’honneur de mes ancêtres, et je veille à ce que notre nom ne soit jamais souillé.",
+    "observations": [
+      "Égide-de-Cendre n’est l’alpha que depuis peu : sa meute des Veilleurs du Sillon n’a qu’un an de plus que celle des Griffes du Serment. Deux meutes nées presque en même temps, forgées par les mêmes épreuves, observées par les mêmes anciens.",
+      "La sienne a parcouru les terres, affronté les ténèbres loin des Caerns ; la vôtre a grandi dans l’ombre du mont Beacon. Lui compare sans cesse ce qu’il a bâti avec ce que vous devenez. Il ne cherche pas à dominer, mais à mesurer, à comprendre et, si besoin, à rappeler le prix de la moindre victoire.",
+      "Il parle peu. Il agit vite. Sa présence suffit à rassembler les siens et à faire taire les doutes. Il ne tolère ni la faiblesse qui trahit, ni l’arrogance sans mérite. Il juge chaque acte à l’aune de la Litanie et des traditions du Sept.",
+      "Autour de son cou, il porte un ancien talisman retrouvé dans les ruines du Tombeau de la Voix Noire. Cette relique, forgée par un ancêtre dont le nom est perdu, résonne avec la mémoire des anciens et renforce sa détermination."
+    ],
+    "illustration": "images/egide-de-cendre.png",
+    "source": "Egide-de-Cendre_Kilian_Storm.jpeg"
+  },
+  {
+    "nom": "Elias Reed",
+    "alias": "Entend-la-Mousse",
+    "auspice": "Théurge",
+    "tribu": "Conseil Fantôme",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Avant de demander quoi que ce soit à un esprit, regarde ce que tu peux lui offrir.",
+    "observations": [
+      "Au sein des Crocs de la Frontière, Elias entretient les relations avec les esprits des bois. Patient et bricoleur, il aime réparer les objets du quotidien. Il aborde les esprits avec la même attention, sans les réduire à de simples sources de renseignements.",
+      "Murmure-de-Glace et Sélène trouvent en lui un interlocuteur attentif. Il prend le temps de négocier et refuse de promettre ce qu’il ne peut offrir.",
+      "Dans l’Umbra, de la mousse apparaît au creux de ses mains."
+    ],
+    "illustration": "images/elias-reed.png",
+    "source": "Elias_Reed_artisan_des_esprits.jpeg"
+  },
+  {
+    "nom": "Lena Mercer",
+    "alias": null,
+    "auspice": "Philodox",
+    "tribu": "Gardiens du Grand Cerf",
+    "role": null,
+    "statut": "Louveteau",
+    "nature": null,
+    "citation": "Je voudrais comprendre ce qui m’arrive sans avoir à renoncer à tout ce que j’étais.",
+    "observations": [
+      "Âgée de vingt et un ans, Lena a vécu son Premier Changement récemment. Étudiante en soins animaliers, elle cherche à retrouver un rythme de vie et à comprendre sa Rage sans renoncer à ses proches ni à son humanité.",
+      "Réservée et indépendante, elle aborde son apprentissage à son propre rythme. Elle tient à conserver la liberté de ses choix et préfère encore sa forme humaine.",
+      "Pour l’instant, Lena n’a ni nom garou ni meute attitrée. Elle découvre progressivement les usages du Sept de l’Étreinte Silencieuse."
+    ],
+    "illustration": "images/lena-mercer.png",
+    "source": "Fiche_de_Lena_Mercer_gardienne_du_Grand_Cerf.jpeg"
+  },
+  {
+    "nom": "Gabriel Cho",
+    "alias": "Défait-les-Nœuds",
+    "auspice": "Ragabash",
+    "tribu": "Marcheurs sur Verre",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Avant de tout arracher, regarde si tu ne peux pas simplement défaire le nœud.",
+    "observations": [
+      "Au sein des Racines du Béton, Gabriel préfère les réparations concrètes et les solutions vérifiables aux grandes déclarations. Technicien et amateur de musique, il aime comprendre comment les choses fonctionnent avant de chercher à les transformer.",
+      "Il pourrait trouver en Carmen et Morgan des interlocuteurs stimulants. Sa curiosité et son sens pratique nourrissent une approche personnelle des problèmes que rencontre sa meute.",
+      "Dans l’Umbra, sa présence évoque des lignes de cuivre entrecoupées de jeunes pousses."
+    ],
+    "illustration": "images/gabriel-cho.png",
+    "source": "Gabriel_Cho_Defait-les-Nuds.jpeg"
+  },
+  {
+    "nom": "Garde-les-Petits",
+    "alias": null,
+    "auspice": "Philodox",
+    "tribu": "Griffes Rouges",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Les petits ne connaissent pas nos frontières. Ils savent seulement où ils peuvent dormir sans crainte.",
+    "observations": [
+      "Né loup, Garde-les-Petits veille sur les tanières et les passages des animaux. Au sein des Crocs de la Frontière, il accorde une attention particulière aux plus jeunes et aux refuges dont dépend leur survie. Il tolère les humains tant que leurs actes ne détruisent pas les siens.",
+      "Coquet apprécie sa franchise. Avec Samuel, il peut discuter des limites de la protection et de ce qu’elle exige de ceux qui en portent la responsabilité.",
+      "Dans l’Umbra, il apparaît sous les traits d’un loup immobile devant un terrier."
+    ],
+    "illustration": "images/garde-les-petits.png",
+    "source": "Garde-les-Petits_gardien_des_tanieres.jpeg"
+  },
+  {
+    "nom": "Hurle-Longtemps",
+    "alias": null,
+    "auspice": "Galliard",
+    "tribu": "Crocs d’Argent",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Tant que quelqu’un prononce leurs noms, les morts ont encore une place parmi nous.",
+    "observations": [
+      "Depuis le retour des Voix d’Avant, Hurle-Longtemps porte les noms des morts. Elle refuse que les récits de leur expédition disparaissent avec la voix de leur totem, Chant-des-Ancêtres. Sa colère éclate surtout lorsqu’elle croit reconnaître une injustice ou un oubli.",
+      "Protectrice de Nuée-de-Mots, elle partage avec Crève-le-Silence le devoir de transmettre, sans toujours partager sa manière de le faire. Elle provoque volontiers Porte-Vérité, dont la jeunesse et les convictions éveillent en elle autant d’intérêt que de défiance.",
+      "Dans l’Umbra, elle apparaît sous les traits d’une louve auréolée d’échos rouges."
+    ],
+    "illustration": "images/hurle-longtemps.png",
+    "source": "Hurle-Longtemps_memoire_des_morts.jpeg"
+  },
+  {
+    "nom": "Hurle-aux-Racines",
+    "alias": null,
+    "auspice": "Galliard",
+    "tribu": "Griffes Rouges",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "La terre garde les chants que nous avons oubliés. Il suffit parfois de s’arrêter pour les entendre.",
+    "observations": [
+      "Né loup, Hurle-aux-Racines raconte le monde à travers les paysages qu’il a traversés. Les terres blessées et les souvenirs anciens nourrissent ses chants, dont les fragments ne suivent pas toujours un ordre compréhensible pour les autres Garous. Son pelage roux le distingue sous sa forme Lupus.",
+      "Au sein des Veilleurs de la Fracture, il porte une part de la mémoire de leur voyage. Sélène écoute volontiers ses récits, tandis que Porte-Vérité les trouve parfois troublants. Ses paroles invitent à chercher ce que les lieux conservent encore, même lorsque leur histoire paraît perdue."
+    ],
+    "illustration": "images/hurle-aux-racines.png",
+    "source": "Hurle-aux-Racines_gardien_des_chants_oublies.jpeg"
+  },
+  {
+    "nom": "Joanie Bell",
+    "alias": "Fend-le-Barrage",
+    "auspice": "Ahroun",
+    "tribu": "Furies Noires",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Il faut parfois savoir reculer pour que les autres puissent avancer.",
+    "observations": [
+      "Au sein des Racines du Béton, Joanie préfère le travail de terrain aux longues discussions. Énergique et protectrice, elle supporte mal l’impunité de ceux qui détruisent le vivant sans avoir à répondre de leurs actes.",
+      "Elle sait pourtant se retirer d’un conflit lorsque des innocents risquent d’en payer le prix. Elle respecte l’autonomie des anciens exilés du Sept, sans se prononcer sur leur éventuel retour.",
+      "Dans l’Umbra, sa présence évoque une eau qui contourne une pierre."
+    ],
+    "illustration": "images/joanie-bell.png",
+    "source": "Joanie_Bell_gardienne_des_rivieres.jpeg"
+  },
+  {
+    "nom": "Mara Keene",
+    "alias": "Racine-de-Fer",
+    "auspice": "Ahroun",
+    "tribu": "Gardiens du Grand Cerf",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "On ne protège pas une forêt en ayant peur de tout ce qui bouge entre ses arbres.",
+    "observations": [
+      "Ancienne garde forestière, Mara connaît les sentiers, les lisières et les refuges de la forêt. À la tête des Crocs de la Frontière, elle veille sur le territoire de Beacon et préfère régler les différends sur place, avant qu’ils ne s’enveniment.",
+      "Solide et volontiers rieuse hors du service, elle respecte Trois Tranches de Vérités, mais refuse que la peur gouverne leurs patrouilles. Quand une meute s’apprête à partir au loin, Mara pense d’abord à ceux qui resteront pour protéger les bois.",
+      "Dans l’Umbra, elle apparaît sous les traits d’une louve aux pattes gainées de racines."
+    ],
+    "illustration": "images/mara-keene.png",
+    "source": "Mara_Keene_gardienne_de_la_foret.jpeg"
+  },
+  {
+    "nom": "Miriam Reyes",
+    "alias": "Main-Voilée",
+    "auspice": "Théurge",
+    "tribu": "Furies Noires",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Le silence d’un esprit mérite autant d’attention que ses paroles.",
+    "observations": [
+      "Au sein des Veilleurs de la Fracture, Miriam s’attache à comprendre les blessures du monde spirituel. Elle porte autour du bras une soie noire où subsistent les traces de runes effacées. Les totems qui ont cessé de parler retiennent particulièrement son attention.",
+      "Elle partage avec Sélène et Samuel certaines de ses préoccupations. Lorsqu’une question dérange, Main-Voilée est souvent celle qui ose la formuler. Ses observations invitent à chercher plus loin, sans prétendre détenir toutes les réponses.",
+      "Dans l’Umbra, sa présence évoque un chœur muet."
+    ],
+    "illustration": "images/miriam-reyes.png",
+    "source": "Miriam_Reyes_Main-Voilee.jpeg"
+  },
+  {
+    "nom": "Nuée-de-Mots",
+    "alias": null,
+    "auspice": "Théurge",
+    "tribu": "Marcheurs sur Verre",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Parfois, les mots ne trouvent plus personne pour les entendre. Alors ils restent dans les choses.",
+    "observations": [
+      "Depuis le retour des Voix d’Avant, Nuée-de-Mots entretient d’étranges conversations avec les glyphes, les ombres et les objets qui l’entourent. Ses paroles alternent entre des fragments limpides et des phrases dont le sens semble lui échapper.",
+      "Hurle-Longtemps veille sur lui depuis leur expédition. Malgré ses difficultés à se faire comprendre, il demeure attentif à ce qui l’entoure, et certains de ses mots méritent qu’on prenne le temps de les écouter.",
+      "Dans l’Umbra, sa silhouette grésille, comme un image dont le signal peine à se stabiliser."
+    ],
+    "illustration": "images/nuee-de-mots.png",
+    "source": "Nuee-de-Mots_les_voix_des_glyphes.jpeg"
+  },
+  {
+    "nom": "Owen Price",
+    "alias": "Laisse-Reprendre",
+    "auspice": "Théurge",
+    "tribu": "Enfants de Gaïa",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "On ne peut pas ordonner à une graine de pousser. On peut seulement lui rendre les conditions dont elle a besoin.",
+    "observations": [
+      "Au sein des Racines du Béton, Owen cultive et soigne les lieux que d’autres croient perdus. Jardinier passionné, il écoute les esprits des terres abîmées et accepte que leur guérison prenne du temps. Sa douceur laisse place à une véritable obstination lorsqu’un pacte menace un lieu fragile.",
+      "Il pourrait partager avec Sélène et Litanie-Rompue ses méthodes pour accompagner les esprits blessés et rendre au vivant les conditions de son retour.",
+      "Dans l’Umbra, de jeunes feuilles apparaissent au bord de ses pas."
+    ],
+    "illustration": "images/owen-price.png",
+    "source": "Owen_Price_Jardinier_des_Racines_du_Beton.jpeg"
+  },
+  {
+    "nom": "Piste-de-Pluie",
+    "alias": null,
+    "auspice": "Ragabash",
+    "tribu": "Traqueurs des Tempêtes",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Pourquoi toujours suivre le même chemin ? Le vent en connaît mille autres.",
+    "observations": [
+      "Née louve, Piste-de-Pluie parcourt les frontières de Beacon avec une curiosité que les longues patrouilles n’ont jamais émoussée. Agile et attentive aux changements du vent, elle sait lire les pistes et apprécie les courses qui n’ont d’autre enjeu que le plaisir de courir.",
+      "Au sein des Crocs de la Frontière, elle n’hésite pas à remettre en question les itinéraires de Racine-de-Fer. Sa compagnie offre une autre manière de découvrir le territoire, notamment pour Joshua, avec qui elle pourrait partager de longues courses.",
+      "Dans l’Umbra, ses empreintes se remplissent d’une eau limpide."
+    ],
+    "illustration": "images/piste-de-pluie.png",
+    "source": "Piste-de-Pluie_sous_lorage.jpeg"
+  },
+  {
+    "nom": "Souvenir-d’Avant",
+    "alias": null,
+    "auspice": null,
+    "tribu": null,
+    "role": null,
+    "statut": null,
+    "nature": "Corax",
+    "citation": "Les chemins changent. Les noms s’effacent. Mais il reste toujours quelqu’un pour se souvenir.",
+    "observations": [
+      "Souvenir-d’Avant accompagne les Veilleurs du Sillon sans appartenir à leur peuple. Messager et observateur, il préfère écouter les récits jusqu’au bout avant d’y ajouter sa propre voix.",
+      "Il a vu ce que les Veilleurs ont découvert au Tombeau de la Voix Noire. De cette expédition, il conserve des souvenirs qu’il ne livre pas à la légère. Sa présence auprès de la meute témoigne d’une confiance forgée au fil des chemins parcourus ensemble.",
+      "Dans l’Umbra, son plumage noir semble porter une multitude d’étoiles."
+    ],
+    "illustration": "images/souvenir-davant.png",
+    "source": "Souvenir-dAvant_messager_des_brumes.jpeg"
+  },
+  {
+    "nom": "Tessa Wardell",
+    "alias": "Rire-au-Froid",
+    "auspice": "Galliard",
+    "tribu": "Rongeurs d’Os",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Si on ne raconte que nos défaites, qui se souviendra de ce qui nous donne encore envie de vivre ?",
+    "observations": [
+      "Au sein des Crocs de la Frontière, Tessa aime retrouver ses compagnons autour d’un repas chaud après les patrouilles. Sociable et attentive, elle raconte aussi bien les petites victoires que les erreurs dont on peut rire ensemble.",
+      "Elle apprécie Crève-le-Silence, mais refuse que chaque récit soit funèbre. Pour les plus jeunes du Sept, sa présence contribue à faire du Caern un lieu familier, où il est encore possible de rire et de reprendre des forces.",
+      "Dans l’Umbra, une buée lumineuse apparaît au rythme de son rire."
+    ],
+    "illustration": "images/tessa-wardell.png",
+    "source": "Tessa_Wardell_au_Caern_silencieux.jpeg"
+  },
+  {
+    "nom": "Trace-du-Vrai-Croc",
+    "alias": null,
+    "auspice": "Philodox",
+    "tribu": "Griffes Rouges",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "La loi n’existe pas pour étouffer le vivant. Elle existe pour lui laisser une chance de durer. Je l’écoute, je la garde, et je refuse qu’on s’en serve pour ne plus voir.",
+    "observations": [
+      "Trace-du-Vrai-Croc n’est pas de ceux qui occupent l’espace par la voix. Chez les Veilleurs du Sillon, il observe d’abord, puis tranche avec une netteté qui laisse peu de place au doute. Son rapport à la Litanie n’a rien d’aveugle : il la traite comme un cadre vivant, forgé pour protéger la meute et le monde, non comme une pierre qu’on brandit pour éviter de penser.",
+      "Attentif à Samuel et respectueux de Hanna, il se montre souvent plus mesuré que son apparence ne le laisse croire. Il sait lire les silences, sentir les fractures dans un groupe et reconnaître le moment où la tradition doit rappeler une limite — ou accepter qu’une limite ancienne ne suffise plus. Cette lucidité en fait un interlocuteur précieux lorsque les certitudes se fissurent.",
+      "La griffe fossilisée qu’il porte au cou vient du Tombeau de la Voix Noire. Chez lui, elle n’a rien d’un trophée : c’est un rappel. File-d’Ombre bénéficie d’une confiance rare de sa part, tandis que Litanie-Rompue sent sur elle sa vigilance tranquille, jamais hostile, toujours éveillée. Dans l’Umbra, son pelage semble mêlé de pierre et de mousse, comme si la forêt elle-même avait décidé de lui prêter mémoire et patience."
+    ],
+    "illustration": "images/trace-du-vrai-croc.png",
+    "source": "Trace-du-Vrai-Croc.jpeg"
+  },
+  {
+    "nom": "Traverse-le-Murmure",
+    "alias": null,
+    "auspice": "Philodox",
+    "tribu": "Arpenteurs Silencieux",
+    "role": null,
+    "statut": null,
+    "nature": null,
+    "citation": "Les chemins gardent la trace de ceux qui les empruntent. Encore faut-il savoir ce que l’on cherche.",
+    "observations": [
+      "Alpha des Veilleurs de la Fracture, Traverse-le-Murmure revient d’un long voyage parmi les Septs isolés de la Nation. Né loup, il observe avec une attention singulière les lieux qu’il traverse et les paroles qu’on lui confie. Mystique et précis, il ne livre que ce qu’il estime pouvoir attester.",
+      "Il prête une attention particulière à Samuel, se tient volontiers à distance de Sélène et entretient avec Égide-de-Cendre une compréhension nuancée. L’os noirci qu’il porte au cou est l’un de ses signes distinctifs.",
+      "Dans l’Umbra, sa silhouette devient grise et ses traces apparaissent avec un léger retard."
+    ],
+    "illustration": "images/traverse-le-murmure.png",
+    "source": "Traverse-le-Murmure_Veilleur_des_Chemins.jpeg"
+  },
+  {
+    "nom": "Adrien Valmont",
+    "alias": null,
+    "auspice": "Philodox",
+    "tribu": "Crocs d’Argent",
+    "role": "Guide des protecteurs • Héritier des serments",
+    "statut": "Vétéran • Ancien Veilleur",
+    "nature": null,
+    "citation": "Le sang ouvre parfois une porte. Ce sont les actes qui décident si tu mérites de la franchir. Les noms hérités impressionnent les vivants. Les ancêtres, eux, regardent seulement ce que tu construis.",
+    "observations": [
+      "Adrien Valmont a passé des décennies sur les routes en tant que Veilleur, parcourant les frontières du territoire, surveillant les sentiers anciens et entretenant les liens avec les Caerns voisins. Il connaît les chemins que peu de Garous ont foulés et les dangers que nul ne voit venir. Aujourd’hui, il ne garde plus les frontières ; il enseigne à d’autres à les comprendre.",
+      "À l’arrivée de Caleb Jordan au Caern, Adrien fut parmi les premiers à exiger des preuves de sa légitimité. Les traditions ne sont pas des ornements, disait-il alors.",
+      "Mais la nuit où il choisit d’écouter au lieu de juger, il découvrit chez le jeune Croc d’Argent non pas l’orgueil d’une lignée, mais la volonté sincère de servir Gaïa et la meute.",
+      "Depuis, sans l’avouer publiquement, il guide Caleb sur le chemin de la responsabilité et de la sagesse. Il ne cherche pas à en faire son héritier, mais le premier d’une génération capable de redéfinir ce que signifie être Croc d’Argent."
+    ],
+    "illustration": "images/adrien-valmont.png",
+    "source": "adrien_valmont_fr.jpeg"
+  },
+  {
+    "nom": "Cerbéra",
+    "alias": null,
+    "auspice": "Théurge",
+    "tribu": "Croc d’Argent",
+    "role": "Gardienne des traditions • Transmettrice des rites",
+    "statut": "Aînée du Sept",
+    "nature": null,
+    "citation": "Cerbéra ne transmet pas les traditions. Elle les incarne.\n\nOn dit qu’elle connaît les noms des esprits qui veillent sur ce Caern depuis avant la naissance des premiers Sept. Lorsqu’elle accomplit un rite, même les plus jeunes sentent le silence changer autour d’eux.\n\nElle ne s’oppose pas au changement par peur, mais parce qu’elle a vu trop de Garous oublier pourquoi les anciens avaient gravé certaines lois dans la pierre. Pourtant, derrière son exigence se cache une certitude plus discrète : chaque génération doit trouver sa propre manière de servir Gaïa.\n\nPeu nombreux sont ceux qui gagnent son estime. Mais lorsqu’elle accorde sa confiance, elle devient une alliée dont la fidélité traverse les générations.",
+    "observations": [
+      "Cerbéra est la gardienne des traditions spirituelles du Sept. Depuis le départ de Marche-entre-les-Rêves, sa parole compte parmi les plus influentes du conseil des anciens.",
+      "Avec CJ (Porte-Vérité), elle se montre particulièrement exigeante. Bien qu’il soit un Croc d’Argent à part entière, il ne descend pas d’une des anciennes lignées illustres de la tribu. À ses yeux, cette absence d’héritage impose un devoir supplémentaire : bâtir sa légitimité par ses actes plutôt que par son nom."
+    ],
+    "illustration": "images/cerbera.png",
+    "source": "cerbera_.jpeg"
+  },
+  {
+    "nom": "Coquet",
+    "alias": null,
+    "auspice": "Ahroun",
+    "tribu": "Griffes Rouges",
+    "role": "Porte-parole des anciens, défenseur des faibles, voix de la tribu",
+    "statut": "Aîné du Sept",
+    "nature": null,
+    "citation": "Coquet ne cherche jamais le combat. Il s’assure simplement que personne d’autre n’ait à le livrer à sa place.\n\nSa voix est rude, mais chacun sait qu’elle s’élève pour ceux qui n’en ont plus. Les faibles trouvent en lui un protecteur ; les arrogants, un rappel que la force n’a de valeur que lorsqu’elle sert les autres.\n\nIl méprise les discours creux. Chaque cicatrice qu’il porte raconte une bataille où il s’est dressé entre le danger et les siens.\n\nIl enseigne que la Rage est un feu. Mal dirigée, elle consume. Maîtrisée, elle éclaire le chemin de toute une meute.",
+    "observations": [
+      "Coquet est l’un des premiers anciens à soutenir les jeunes Garous lorsqu’ils doivent agir plutôt que débattre. Il rappelle sans cesse que la force n’a de sens que si elle protège la meute.",
+      "Il préfère souvent la forme Lupus, où il dit retrouver la vérité des instincts et le lien le plus pur avec Gaïa."
+    ],
+    "illustration": "images/coquet.png",
+    "source": "coquet.jpeg"
+  },
+  {
+    "nom": "Éclat du Tonnerre",
+    "alias": null,
+    "auspice": "Ahroun",
+    "tribu": "Arpenteurs Silencieux",
+    "role": "Champion des voyageurs, garant des chemins et des serments",
+    "statut": "Ancien du Sept",
+    "nature": null,
+    "citation": "Si Voix entendait l’orage arriver, Éclat était celui qui courait déjà sous la pluie.\n\nIl frappait avant que la peur n’ait le temps de gagner les autres.\n\nBeaucoup le prenaient pour un guerrier impulsif. Ils oubliaient qu’il n’acceptait jamais de laisser quelqu’un se battre seul.\n\nAvec son frère, ils étaient devenus incapables de vivre sous le même toit que nous. Vent Carmin les a envoyés sur les routes.\n\nAujourd’hui encore je ne sais pas si elle les a punis, ou sauvés.",
+    "observations": [
+      "Éclat du Tonnerre partage l’exil de son frère depuis deux ans. Ensemble, ils ont fondé un club de motards installé aux abords de Beacon.",
+      "Loin du Caern, ils continuent de servir Gaïa selon leurs propres règles, intervenant dans les territoires oubliés et protégeant les voyageurs et Garous isolés.",
+      "Malgré leur bannissement, leur intervention décisive contre les forces d’Alaric a rappelé à tous qu’ils n’avaient jamais renoncé à leur serment envers Gaïa."
+    ],
+    "illustration": "images/eclat-du-tonnerre.png",
+    "source": "eclat_du_tonnerre_.jpeg"
+  },
+  {
+    "nom": "Larmes-Étoilées",
+    "alias": null,
+    "auspice": "Galliard",
+    "tribu": "Gardiens du Grand Cerf",
+    "role": "Recueil des légendes • Voix des ancêtres",
+    "statut": "Gardienne de la Salle du Recueil",
+    "nature": null,
+    "citation": "Les morts ne demandent pas que l’on pleure leur absence. Ils demandent seulement que quelqu’un se souvienne pourquoi ils sont tombés. Chaque victoire oubliée est une défaite qui recommence. Chaque serment oublié est un ancêtre que l’on tue une seconde fois.",
+    "observations": [
+      "Chaque pierre dressée dans la Salle du Recueil est passée un jour entre les mains de Larmes-Étoilées. C’est elle qui accueille les morts, reçoit les nouveaux souvenirs et veille à ce qu’aucun nom ne disparaisse avec le temps.",
+      "Elle conduit les rites funéraires, les cérémonies du souvenir, les hommages aux anciens et les serments prononcés devant les tombes. Lorsqu’elle parle, sa voix grave et douce semble parfois se mêler à celle des ancêtres eux-mêmes, comme si le Caern entier retenait son souffle pour écouter.",
+      "Jamais autoritaire, toujours attentive, elle écoute davantage qu’elle ne conseille et croit que chaque Garou possède déjà la réponse qu’il cherche ; son rôle est simplement de lui offrir le silence nécessaire pour l’entendre.",
+      "Les esprits du souvenir viennent naturellement vers elle, attirés par la mémoire qu’elle porte et par le respect infini qu’elle accorde à ceux qui ont combattu avant nous."
+    ],
+    "illustration": "images/larmes-etoilees.png",
+    "source": "larmes_etoilees_.jpeg"
+  },
+  {
+    "nom": "Morgan",
+    "alias": "Silence-dans-le-Réseau",
+    "auspice": "Théurge",
+    "tribu": "Marcheurs sur Verre",
+    "role": "Médiateur des esprits • Guide umbral",
+    "statut": "Errant du réseau",
+    "nature": null,
+    "citation": "Je ne cherche pas à tout comprendre. Je parle. J’écoute. Et parfois, ils me répondent.",
+    "observations": [
+      "Morgan est l’un des rares Garous capables de naviguer aussi naturellement entre l’Umbra et les réseaux numériques. Pour lui, serveurs, fibres optiques et flux de données sont des territoires habités, où les esprits murmurent autant que dans les forêts.",
+      "Avec Carmen, il partage une compréhension instinctive de cette Umbra moderne. Il ne lui enseigne pas des réponses, mais une manière d’écouter ce qui se cache entre les lignes. Les anciens disent que lorsqu’il disparaît plusieurs semaines, il revient toujours avec un avertissement... et qu’il finit invariablement par se révéler juste."
+    ],
+    "illustration": "images/morgan.png",
+    "source": "morgan.jpeg"
+  },
+  {
+    "nom": "Murmure-de-Glace",
+    "alias": null,
+    "auspice": "Théurge",
+    "tribu": "Chasseurs de Tempêtes",
+    "role": "Écouteuse des échos • Sentinelle des seuils",
+    "statut": "Gardienne du Puits de Lune",
+    "nature": null,
+    "citation": "Le froid n’est pas absence de vie. Il est silence. Il est mémoire. Il est ce qui reste lorsque tout le reste a hurlé.",
+    "observations": [
+      "Murmure-de-Glace parle peu. Chaque parole est pesée comme la neige avant la chute, chaque silence observé, écouté et retenu.",
+      "Née dans les eaux du Puits de Lune, elle a grandi dans l’écoute des échos : les voix des anciens, les souffles du Voile, les murmures des esprits oubliés.",
+      "Gardienne des seuils invisibles, elle veille là où le Voile s’amincit. Son silence reflète la lune, et sa présence rappelle que la mémoire ne meurt jamais vraiment.",
+      "Elle dort souvent les yeux entrouverts, comme si elle veillait sur plusieurs mondes à la fois. Le froid la suit, mais il ne mord jamais : il apaise.",
+      "Ceux qui cherchent des réponses la trouvent rarement bavarde. Mais ceux qui savent écouter repartent toujours changés."
+    ],
+    "illustration": "images/murmure-de-glace.png",
+    "source": "murmure_de_glace.jpeg"
+  },
+  {
+    "nom": "Taches de Pourpre Sombre",
+    "alias": null,
+    "auspice": "Galliard",
+    "tribu": "Seigneurs de l’Ombre",
+    "role": "Conservateur des mémoires • Conseiller du Sept • Le gardien des récits",
+    "statut": "Aîné du Sept",
+    "nature": null,
+    "citation": "On dit que Taches de Pourpre Sombre ne raconte jamais une histoire deux fois de la même manière. Non parce qu’il oublie, mais parce que chacun doit entendre la leçon qui lui est destinée.\n\nIl porte la mémoire du Sept comme d’autres portent une arme. Les récits qu’il transmet ne glorifient pas les héros ; ils rappellent le prix de leurs choix.\n\nDans l’ombre, il observe davantage qu’il ne parle. Beaucoup le prennent pour un sage. Ceux qui le connaissent savent qu’il est avant tout un stratège, capable de lire les silences comme d’autres lisent les paroles.\n\nQuand il raconte une histoire, ce n’est jamais pour parler du passé. C’est pour préparer ceux qui écriront la suivante.",
+    "observations": [
+      "Taches de Pourpre Sombre est le gardien de la mémoire du Sept. Les décisions importantes passent souvent par lui, car il se souvient des conséquences des choix des générations précédentes.",
+      "Il encourage les plus jeunes à remettre les certitudes en question, mais exige d’eux qu’ils connaissent d’abord l’histoire de ceux qui les ont précédés."
+    ],
+    "illustration": "images/taches-de-pourpre-sombre.png",
+    "source": "taches_de_pourpre_sombre.jpeg"
+  },
+  {
+    "nom": "Trois Tranches de Vérités",
+    "alias": null,
+    "auspice": "Ahroun",
+    "tribu": "Rongeur d’Os",
+    "role": "Guide des louveteaux, protecteur de l’entrée",
+    "statut": "Gardien du Cairn",
+    "nature": null,
+    "citation": "La vérité ne se dit pas d’un seul souffle. Elle se tranche. Elle se saigne. Et elle se partage, ou elle se perd.\n\nChaque gardien du Cairn porte trois tranches : ce qu’il a vu, ce qu’il a tu, ce qu’il ne pardonnera jamais. Je suis le gardien. Ces trois-là, je les porte pour tous.\n\nOn croit que je ne parle jamais. C’est que tu n’as pas encore mérité d’entendre la première.",
+    "observations": [
+      "Gardien du Cairn depuis plus de trente hivers, Trois Tranches de Vérités veille à ce que nul ne franchisse le seuil sacré sans en comprendre le poids.",
+      "Il juge les âmes à leurs actes plus qu’à leurs paroles.",
+      "Il enseigne aux jeunes Ahrouns la voie du sang versé pour Gaïa, et le devoir de se taire quand la parole souillerait l’équilibre.",
+      "Sa présence est une épreuve autant qu’une protection. Il porte les mémoires que le Sept lui a confiées, et défend le Cairn contre ceux qui voudraient en pervertir le sens."
+    ],
+    "illustration": "images/trois-tranches-de-verites.png",
+    "source": "trois_tranches_de_verites_.jpeg"
+  },
+  {
+    "nom": "Vent Carmin",
+    "alias": null,
+    "auspice": "Philodox",
+    "tribu": "Furies Noires",
+    "role": "Juge des lignées • Maîtresse de la cicatrice",
+    "statut": "Aînée du Sept • Gardienne de l’équilibre du Caern",
+    "nature": null,
+    "citation": "Vent Carmin ne parle presque jamais pour rien. Chaque mot qu’elle pose est un éclat de vérité que tu regrettes d’avoir entendu, mais dont tu sais qu’il fallait l’entendre.\n\nElle ne juge pas pour rabaisser, elle juge pour révéler ce que tu refuses de voir en toi-même.\n\nCeux qui ont affronté sa colère disent que ce n’était pas la Rage qui les terrassait, mais le regard d’une femme qui avait déjà pleuré plus de morts que tu n’imagines pouvoir en porter.\n\nElle porte la mémoire des fautes que nous avons tous commises, et la justice que nous devons à ceux qui sont tombés.\n\nSi un jour Vent Carmin t’accorde sa confiance, souviens-toi : tu ne l’as pas méritée. C’est elle qui a décidé que tu pouvais encore changer.",
+    "observations": [
+      "Depuis le départ de Marche-entre-les-Rêves, Vent Carmin assume de fait la direction morale du Sept. Sans porter officiellement le titre d’Alpha, sa parole fait autorité lors des conclaves et des jugements.",
+      "Elle est également la mentor de Voix du Cercle (Samuel). Elle voit en lui un Philodox capable d’apaiser les conflits sans renoncer aux traditions, mais ses enseignements sont exigeants : elle attend de lui qu’il apprenne à rendre des décisions justes, même lorsqu’elles blessent."
+    ],
+    "illustration": "images/vent-carmin.png",
+    "source": "vent_carmin.jpeg"
+  },
+  {
+    "nom": "Voix du Silence",
+    "alias": null,
+    "auspice": "Ahroun",
+    "tribu": "Arpenteurs Silencieux",
+    "role": "Ancien exilé en observation, garant du non-dit",
+    "statut": "Ancien du Sept",
+    "nature": null,
+    "citation": "Il ne parlait presque jamais. Pourtant, lorsqu’il levait enfin les yeux, toute la salle comprenait qu’il avait déjà vu ce que nous mettions encore des jours à comprendre.\n\nSon frère courait devant. Lui suivait les traces. Ensemble, ils formaient quelque chose de rare... jusqu’à ce que leurs querelles deviennent plus fortes que leur amour.\n\nLe jour où Vent Carmin les a exilés, personne n’a parlé. Pas parce que nous étions d’accord. Parce que nous savions qu’elle avait raison.\n\nJe croyais ne jamais les revoir. Puis Alaric est venu.",
+    "observations": [
+      "Voix du Silence fut exilé avec son frère Éclat du Tonnerre il y a deux ans après que leur rivalité menaça l’équilibre du Sept.",
+      "Depuis, ils vivent à la périphérie de Beacon où ils dirigent un club de motards composé d’humains.",
+      "Ils sillonnent les routes oubliées de l’État de New York, protégeant ceux que les Sept ne peuvent atteindre.",
+      "Leur retour lors de l’assaut contre le Sept d’Alaric fut la première fois que la majorité des Garous les revoyait depuis leur exil."
+    ],
+    "illustration": "images/voix-du-silence.png",
+    "source": "voix_du_silence.jpeg"
+  }
+]
