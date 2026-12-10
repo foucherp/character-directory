@@ -734,7 +734,7 @@
     "historique": "Étudie l'art et aime la photographie. Elle a repris sa relation avec CJ après sa libération de l'esprit qui la possédait. Elle a accepté d'emménager avec lui.",
     "perception_CJ": "CJ aime la femme qu'il a découverte après sa libération. Leur accord sur les secrets de CJ ne dispense pas celui-ci d'être honnête.",
     "sources": "Bible de Nellie ; journal, prologue et annexes de la partie 2",
-    "illustration": null
+    "illustration": "images/nellie-grant.jpeg"
   },
   {
     "nom": "June Malory",
@@ -748,7 +748,7 @@
     "historique": "Les familles Jordan et Malory se connaissent depuis longtemps. CJ a longtemps éprouvé des sentiments amoureux pour June, sans construire la relation qu'il imaginait.",
     "perception_CJ": "Son bien-être compte toujours pour CJ, qui a choisi de construire sa vie avec Nellie.",
     "sources": "Répertoire des personnages secondaires ; journal, annexes de la partie 2",
-    "illustration": null
+    "illustration": "images/june-malory.jpeg"
   },
   {
     "nom": "Elijah Jordan",
@@ -762,7 +762,7 @@
     "historique": "Quinze ans, lycéen, studieux, aime le football américain. Il est proche de son frère et ressent la pression de ses parents.",
     "perception_CJ": "CJ est très fier de lui.",
     "sources": "Bible d'Elijah",
-    "illustration": null
+    "illustration": "images/elijah-jordan.jpeg"
   },
   {
     "nom": "Milton Jordan",
@@ -775,7 +775,7 @@
     "historique": "Associé à l'entreprise familiale. Il envisageait pour CJ des études puis une entrée progressive dans l'entreprise ; CJ a suivi une autre voie.",
     "perception_CJ": "CJ peut ressentir ses décisions comme contraignantes.",
     "sources": "Répertoire des personnages secondaires",
-    "illustration": null
+    "illustration": "images/milton-jordan.jpeg"
   },
   {
     "nom": "Élisabeth Jordan",
@@ -788,7 +788,7 @@
     "historique": "Présente dans la vie familiale et sportive de ses fils. Elle s'inquiète des changements de CJ depuis l'accident et souhaite qu'il assume davantage de responsabilités.",
     "perception_CJ": null,
     "sources": "Répertoire des personnages secondaires",
-    "illustration": null
+    "illustration": "images/elisabeth-jordan.jpeg"
   },
   {
     "nom": "Astrid Van Heller",
@@ -801,7 +801,7 @@
     "historique": "CJ la connaissait de vue au lycée. Ils ont échangé lors de l'anniversaire de Nellie ; Astrid lui a exprimé ses réserves après avoir vu sa fille souffrir.",
     "perception_CJ": "CJ comprend ses réserves et souhaite avant tout que Nellie aille bien.",
     "sources": "Répertoire des personnages secondaires ; journal, anniversaire de Nellie",
-    "illustration": null
+    "illustration": "images/astrid-van-heller.jpeg"
   },
   {
     "nom": "Charles Grant",
@@ -814,7 +814,7 @@
     "historique": "Vit à New York. Divorcé d'Astrid, il garde des contacts avec sa fille. Les échanges personnels avec CJ restent peu documentés.",
     "perception_CJ": null,
     "sources": "Répertoire des personnages secondaires ; bible de Nellie",
-    "illustration": null
+    "illustration": "images/charles-grant.jpeg"
   },
   {
     "nom": "Éléonore",
@@ -828,7 +828,7 @@
     "historique": "Prend des photographies et a participé à l'organisation de l'anniversaire surprise de Nellie avec CJ.",
     "perception_CJ": "CJ rapporte avec humour leurs échanges pendant les préparatifs.",
     "sources": "Répertoire des personnages secondaires ; journal, 10 et 11 octobre",
-    "illustration": null
+    "illustration": "images/eleonore.jpeg"
   },
   {
     "nom": "Carmen",
@@ -927,7 +927,7 @@
     "historique": "Sociable, charismatique et joueur ; ancien quarterback au lycée. Protecteur envers ses proches, il assume des responsabilités de commandement.",
     "perception_CJ": "Cherche à protéger les siens sans les mettre en danger et à limiter la violence.",
     "sources": "Bible de CJ",
-    "illustration": null
+    "illustration": "images/caleb-jordan.jpeg"
   },
   {
     "nom": "Coach Douglas",
