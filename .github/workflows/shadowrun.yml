@@ -1,0 +1,46 @@
+name: Synchroniser Shadowrun
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: character-directory-pages
+  cancel-in-progress: false
+jobs:
+  import-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Import public Shadowrun data and portraits
+        run: |
+          python3 -m pip install --break-system-packages Pillow
+          python3 scripts/import-shadowrun.py
+      - name: Commit validated changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/shadowrun data/campaigns.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Synchronize Shadowrun directory"
+            git push origin HEAD:main
+          fi
+      - run: python3 scripts/build-index.py
+      - run: python3 scripts/build-icons.py
+      - uses: actions/configure-pages@v5
+      - run: |
+          mkdir -p _site
+          cp index.html app.js style.css sw.js manifest.webmanifest icon.svg icon-contacts.jpg apple-touch-icon.png icon-192.png icon-512.png _site/
+          cp -r data _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

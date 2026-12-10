@@ -23,3 +23,6 @@ La visionneuse ne change jamais de contact. Pour ajouter plusieurs photos, dépo
 
 ## Synchronisation différentielle (0.6.0)
 Le workflow Build and publish directory génère data/sync-index.json à chaque déploiement. Configurer Settings > Pages > Source : GitHub Actions. L’index utilise les SHA Git des fichiers et permet de réutiliser les images locales, sans sondage de noms inexistants. Les galeries acceptent des numéros discontinus. La première migration vérifie les empreintes des images déjà enregistrées. Les vérifications automatiques sont espacées de cinq minutes, le bouton de synchronisation reste immédiat. En cas d’échec, la dernière copie valide est conservée.
+
+## Shadowrun
+Dans Actions, lancer **Synchroniser Shadowrun** sur main. Le script importe uniquement les fiches et portraits accessibles publiquement depuis Kagami Ren Journal / Supabase, valide les images, enregistre les changements dans data/shadowrun et publie le site. Aucun accès Supabase depuis l'application, aucune exécution programmée. Une erreur d'import interrompt la publication. Le workflow publie lui-même, car les commits effectués avec GITHUB_TOKEN ne déclenchent pas un second workflow push.
