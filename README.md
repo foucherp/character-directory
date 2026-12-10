@@ -1,15 +1,15 @@
 # Character Directory
 
-Répertoire universel de personnages de JDR, PWA sans serveur.
+Répertoire universel de personnages de JDR. Version 0.2.0 : synchronisation des campagnes publiées sur GitHub, sans import ZIP dans l'application.
 
-## Utilisation
+## Données
 
-Ouvrir https://foucherp.github.io/character-directory/ en ligne une première fois. Attendre le message de disponibilité hors ligne. Importer le ZIP `personnages.zip` ou un JSON. Nommer le répertoire. Les fiches et portraits restent dans IndexedDB sur cet appareil, jamais envoyés à GitHub. Exporter le ZIP pour sauvegarder ou transférer les données. La suppression des données du navigateur peut effacer les répertoires.
+`data/campaigns.json` répertorie les campagnes (`id`, `title`, `file`). Chaque `file` pointe vers un tableau JSON de personnages (`nom` ou `name`, `alias` facultatif, `illustration` chemin relatif, autres champs libres). Les images sont stockées à côté du JSON, dans `images/`. Pour Werewolf : `data/werewolf/personnages.json` et `data/werewolf/images/`.
 
-## Format
+Pour ajouter ou modifier un personnage, modifier les données dans GitHub et ajouter son portrait si nécessaire. Pour ajouter une campagne, créer son dossier et l'enregistrer dans `data/campaigns.json`. Les fichiers publiés sur ce dépôt public sont accessibles publiquement.
 
-ZIP contenant `personnages.json` (tableau de personnages avec `nom` ou `name`, `alias` facultatif, `illustration` chemin relatif vers une image, autres champs libres) et les images correspondantes. Un dossier parent dans le ZIP est accepté. ZIP standard stocké ou Deflate, navigateur récent requis.
+## Consultation
 
-## Installation
+Ouvrir https://foucherp.github.io/character-directory/ en ligne. L'application synchronise les données au démarrage, au retour au premier plan et au retour de la connexion. Le bouton Synchroniser permet de relancer la mise à jour. Une copie complète des fiches et portraits est enregistrée dans IndexedDB sur l'appareil. Le service worker met en cache l'application. La suppression des données du navigateur peut effacer cette copie locale.
 
-Safari iOS : Partager > Sur l’écran d’accueil. Chrome Android : menu > Installer l’application / Ajouter à l’écran d’accueil. Après installation et import, la consultation ne nécessite pas de connexion.
+Installation : Safari iOS > Partager > Sur l'écran d'accueil ; Chrome Android > menu > Installer ou ajouter à l'écran d'accueil.
