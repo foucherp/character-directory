@@ -13,3 +13,7 @@ Pour ajouter ou modifier un personnage, modifier les données dans GitHub et ajo
 Ouvrir https://foucherp.github.io/character-directory/ en ligne. L'application synchronise les données au démarrage, au retour au premier plan et au retour de la connexion. Le bouton Synchroniser permet de relancer la mise à jour. Une copie complète des fiches et portraits est enregistrée dans IndexedDB sur l'appareil. Le service worker met en cache l'application. La suppression des données du navigateur peut effacer cette copie locale.
 
 Installation : Safari iOS > Partager > Sur l'écran d'accueil ; Chrome Android > menu > Installer ou ajouter à l'écran d'accueil.
+
+## Association automatique des portraits (v0.4.2)
+
+Déposer les images dans le dossier `images/` situé à côté du JSON de la campagne. Pour les fiches sans portrait explicite, l'application recherche automatiquement un fichier dont le nom correspond au nom du personnage en minuscules, sans accents, avec des tirets à la place des espaces et de la ponctuation. Extensions acceptées : PNG, JPG, JPEG, WebP, AVIF et GIF. Exemple : `Éléonore` → `eleonore.jpeg`. Une association explicite dans le JSON reste prioritaire. En cas de noms identiques après normalisation, une association explicite est requise. Les portraits trouvés sont stockés localement lors de la synchronisation, sans modification du JSON distant.
