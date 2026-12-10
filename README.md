@@ -20,3 +20,6 @@ Déposer les images dans le dossier `images/` situé à côté du JSON de la cam
 
 ## Galerie individuelle (v0.5.3)
 La visionneuse ne change jamais de contact. Pour ajouter plusieurs photos, déposer le portrait principal `nellie-grant.jpeg`, puis `nellie-grant-2.jpeg`, `nellie-grant-3.png`, etc., sans sauter de numéro (jusqu'à 30). On peut également déclarer les chemins dans le tableau `photos` du personnage. Les commandes de navigation sont masquées lorsqu'une seule photo est disponible.
+
+## Synchronisation différentielle (0.6.0)
+Le workflow Build and publish directory génère data/sync-index.json à chaque déploiement. Configurer Settings > Pages > Source : GitHub Actions. L’index utilise les SHA Git des fichiers et permet de réutiliser les images locales, sans sondage de noms inexistants. Les galeries acceptent des numéros discontinus. La première migration vérifie les empreintes des images déjà enregistrées. Les vérifications automatiques sont espacées de cinq minutes, le bouton de synchronisation reste immédiat. En cas d’échec, la dernière copie valide est conservée.
