@@ -735,7 +735,16 @@
     "perception_CJ": "CJ aime la femme qu'il a découverte après sa libération. Leur accord sur les secrets de CJ ne dispense pas celui-ci d'être honnête.",
     "sources": "Bible de Nellie ; journal, prologue et annexes de la partie 2",
     "illustration": "images/nellie-grant.jpeg",
-    "favorite": true
+    "favorite": true,
+    "photos": [
+      "images/nellie-grant.jpeg",
+      "images/nellie-grant-2.jpeg",
+      "images/nellie-grant-3.jpeg",
+      "images/nellie-grant-4.jpeg",
+      "images/nellie-grant-5.jpeg",
+      "images/nellie-grant-6.jpeg",
+      "images/nellie-grant-7.jpeg"
+    ]
   },
   {
     "nom": "June Malory",
