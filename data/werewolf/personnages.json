@@ -910,10 +910,13 @@
     ],
     "nature": "Garou",
     "relation_avec_CJ": "Nouvelle venue au Caern.",
-    "historique": "Rencontrée le 20 octobre à l'usine. Commence sa formation et pousse son premier hurlement le 21 octobre. Son intégration à la meute n'est pas actée à la fin du prologue.",
+    "historique": "Maddie a vécu son Premier Changement lors de son intrusion dans les installations de Hartwell. Militante engagée, elle porte un regard critique sur les institutions et les rapports de pouvoir. Retrouvée par les Griffes du Serment, elle a contribué à leur intervention avant d’être accueillie au Caern par Vent Carmin. Sa formation a commencé le 21 octobre. Elle découvre désormais les traditions du Sept et les exigences de sa nouvelle nature. Son intégration aux Griffes du Serment est prévue à l’issue de son initiation. Son nom garou reste à construire.",
     "perception_CJ": "CJ la trouve exaspérante mais reconnaît ses capacités.",
-    "sources": "Répertoire du monde surnaturel ; journal, 20 et 21 octobre",
-    "illustration": null
+    "sources": "Répertoire du monde surnaturel ; journal, 20 et 21 octobre ; fiche illustrée de Maddie fournie par le joueur",
+    "illustration": null,
+    "auspice": "Ragabash",
+    "tribu": "Rongeurs d’Os",
+    "statut": "Louveteau"
   },
   {
     "nom": "Caleb Jordan",
