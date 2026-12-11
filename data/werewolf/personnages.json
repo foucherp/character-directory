@@ -724,7 +724,7 @@
   },
   {
     "nom": "Nellie Grant",
-    "alias": null,
+    "alias": "Nel",
     "categories": [
       "Attaches",
       "Entourage proche"
@@ -738,13 +738,14 @@
     "favorite": true,
     "photos": [
       "images/nellie-grant.jpeg",
+      "images/nellie-grant-4.jpeg",
       "images/nellie-grant-2.jpeg",
       "images/nellie-grant-3.jpeg",
-      "images/nellie-grant-4.jpeg",
       "images/nellie-grant-5.jpeg",
       "images/nellie-grant-6.jpeg",
       "images/nellie-grant-7.jpeg"
-    ]
+    ],
+    "date_naissance": "11/10"
   },
   {
     "nom": "June Malory",
@@ -758,7 +759,8 @@
     "historique": "Les familles Jordan et Malory se connaissent depuis longtemps. CJ a longtemps éprouvé des sentiments amoureux pour June, sans construire la relation qu'il imaginait.",
     "perception_CJ": "Son bien-être compte toujours pour CJ, qui a choisi de construire sa vie avec Nellie.",
     "sources": "Répertoire des personnages secondaires ; journal, annexes de la partie 2",
-    "illustration": "images/june-malory.jpeg"
+    "illustration": "images/june-malory.jpeg",
+    "date_naissance": "12/06"
   },
   {
     "nom": "Elijah Jordan",
@@ -772,7 +774,8 @@
     "historique": "Quinze ans, lycéen, studieux, aime le football américain. Il est proche de son frère et ressent la pression de ses parents.",
     "perception_CJ": "CJ est très fier de lui.",
     "sources": "Bible d'Elijah",
-    "illustration": "images/elijah-jordan.jpeg"
+    "illustration": "images/elijah-jordan.jpeg",
+    "date_naissance": "30/03"
   },
   {
     "nom": "Milton Jordan",
@@ -940,7 +943,10 @@
     "historique": "Sociable, charismatique et joueur ; ancien quarterback au lycée. Protecteur envers ses proches, il assume des responsabilités de commandement.",
     "perception_CJ": "Cherche à protéger les siens sans les mettre en danger et à limiter la violence.",
     "sources": "Bible de CJ",
-    "illustration": "images/caleb-jordan.jpeg"
+    "illustration": "images/caleb-jordan.jpeg",
+    "auspice": "Galliard",
+    "tribu": "Croc d'argent",
+    "date_naissance": "23/02"
   },
   {
     "nom": "Coach Douglas",
