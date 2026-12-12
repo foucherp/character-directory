@@ -1120,5 +1120,17 @@
     "role": "Oncle maternel de Nellie",
     "historique": "Frère d’Astrid Van Heller et oncle maternel de Nellie. Il réside à New York.",
     "relation_avec_CJ": "Oncle de sa compagne."
+  },
+  {
+    "nom": "Emma",
+    "categories": [
+      "Entourage proche"
+    ],
+    "role": "Petite amie d’Elijah Jordan",
+    "historique": "Lycéenne dans le même établissement qu’Elijah, qu’elle connaît depuis plusieurs mois. Leur relation a débuté autour d’Halloween. Le 4 novembre, Elijah la présente à CJ et Nellie lors d’un double rendez-vous dans un diner de Beacon. Emma se passionne pour l’astronomie, économise pour acheter son premier véritable télescope et rêve d’observer la Voie lactée dans les grands parcs nationaux de l’Ouest américain. Nellie lui propose une sortie pour photographier le ciel nocturne. Elles échangent leurs numéros à la fin de la soirée.",
+    "observations": "Un peu réservée au début de la rencontre, elle se détend rapidement. Affectueuse avec Elijah, elle aime le taquiner gentiment. C’est elle qui a pris l’initiative de leur premier baiser.",
+    "relation_avec_CJ": "Petite amie de son petit frère. CJ et Nellie l’apprécient.",
+    "perception_CJ": "CJ est content pour Elijah et apprécie Emma.",
+    "sources": "À chacun son tour ; journal de campagne, 4 novembre"
   }
 ]
