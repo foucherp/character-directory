@@ -499,7 +499,8 @@
     "source": "Traverse-le-Murmure_Veilleur_des_Chemins.jpeg",
     "categories": [
       "Garous"
-    ]
+    ],
+    "historique": "Le 4 novembre, Vent Carmin informe les Griffes du Serment que Traverse-le-Murmure et sa meute ont découvert un refuge à Newburgh où cohabitent Garous et humains."
   },
   {
     "nom": "Adrien Valmont",
@@ -1173,7 +1174,7 @@
     "historique": "Accueille les Griffes du Serment au refuge de Newburgh, où cohabitent Garous et humains, le 4 novembre. Parle ouvertement des Garous.",
     "relation_avec_CJ": "Rencontre lors de la mission de prise de contact avec le refuge.",
     "sources": "Journal de campagne Partie 2, 4 novembre",
-    "observations": "Le journal ne précise pas son identité complète ni si elle est Abigail Walker."
+    "observations": "Distincte d’Abigail Walker (Nuit-qui-Brise). Son identité complète et sa nature restent inconnues."
   },
   {
     "nom": "Jonas",
