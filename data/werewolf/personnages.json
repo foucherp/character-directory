@@ -1132,5 +1132,80 @@
     "relation_avec_CJ": "Petite amie de son petit frère. CJ et Nellie l’apprécient.",
     "perception_CJ": "CJ est content pour Elijah et apprécie Emma.",
     "sources": "À chacun son tour ; journal de campagne, 4 novembre"
+  },
+  {
+    "nom": "Mara",
+    "categories": [
+      "Connaissances"
+    ],
+    "role": "Interlocutrice au refuge de Newburgh",
+    "historique": "Accueille les Griffes du Serment le 4 novembre. Informe la meute que Noah Fletcher, un Garou itinérant, a renoncé à venir au refuge. Accepte ensuite de recevoir le Garou qui observait les lieux.",
+    "relation_avec_CJ": "Interlocutrice lors de la prise de contact avec le refuge.",
+    "observations": "Distincte de Mara Keene (Racine-de-Fer) du Caern. Sa nature n’est pas établie.",
+    "sources": "Journal de campagne Partie 2, 4 novembre"
+  },
+  {
+    "nom": "Thomas",
+    "categories": [
+      "Connaissances"
+    ],
+    "role": "Personne rencontrée au refuge de Newburgh",
+    "historique": "Accueille les Griffes du Serment au refuge de Newburgh, où cohabitent Garous et humains, le 4 novembre. Parle ouvertement des Garous.",
+    "relation_avec_CJ": "Rencontre lors de la mission de prise de contact avec le refuge.",
+    "sources": "Journal de campagne Partie 2, 4 novembre"
+  },
+  {
+    "nom": "Elena",
+    "categories": [
+      "Connaissances"
+    ],
+    "role": "Personne rencontrée au refuge de Newburgh",
+    "historique": "Accueille les Griffes du Serment au refuge de Newburgh, où cohabitent Garous et humains, le 4 novembre. Parle ouvertement des Garous.",
+    "relation_avec_CJ": "Rencontre lors de la mission de prise de contact avec le refuge.",
+    "sources": "Journal de campagne Partie 2, 4 novembre"
+  },
+  {
+    "nom": "Abigail",
+    "categories": [
+      "Connaissances"
+    ],
+    "role": "Personne rencontrée au refuge de Newburgh",
+    "historique": "Accueille les Griffes du Serment au refuge de Newburgh, où cohabitent Garous et humains, le 4 novembre. Parle ouvertement des Garous.",
+    "relation_avec_CJ": "Rencontre lors de la mission de prise de contact avec le refuge.",
+    "sources": "Journal de campagne Partie 2, 4 novembre",
+    "observations": "Le journal ne précise pas son identité complète ni si elle est Abigail Walker."
+  },
+  {
+    "nom": "Jonas",
+    "categories": [
+      "Connaissances"
+    ],
+    "role": "Personne rencontrée au refuge de Newburgh",
+    "historique": "Accueille les Griffes du Serment au refuge de Newburgh, où cohabitent Garous et humains, le 4 novembre. Parle ouvertement des Garous.",
+    "relation_avec_CJ": "Rencontre lors de la mission de prise de contact avec le refuge.",
+    "sources": "Journal de campagne Partie 2, 4 novembre"
+  },
+  {
+    "nom": "Noah Fletcher",
+    "categories": [
+      "Garous",
+      "Enquêtes"
+    ],
+    "role": "Garou itinérant",
+    "historique": "Avait envisagé de rejoindre le refuge de Newburgh avant d’annoncer à Mara qu’il ne viendrait plus. Maddie obtient un rendez-vous avec lui le 4 novembre. Lors de cette entrevue avec Maddie, Carmen et Samuel, il rapporte avoir été mis en garde contre le refuge par Elias Voss, qui le présente comme étant à la solde des Caerns.",
+    "relation_avec_CJ": "CJ souhaite le rencontrer mais ne participe pas à l’entrevue en ville.",
+    "sources": "Journal de campagne Partie 2, 4 novembre"
+  },
+  {
+    "nom": "Elias Voss",
+    "categories": [
+      "Garous",
+      "Enquêtes"
+    ],
+    "role": "Garou mentionné par Noah Fletcher",
+    "historique": "Selon Noah Fletcher, Elias Voss l’a mis en garde contre le refuge de Newburgh, qu’il présente comme étant à la solde des Caerns. Carmen souhaite se renseigner à son sujet.",
+    "relation_avec_CJ": "CJ n’a pas rencontré Elias Voss lors de cette journée.",
+    "observations": "Les affirmations rapportées par Noah ne sont pas vérifiées. Les motivations d’Elias Voss restent inconnues.",
+    "sources": "Journal de campagne Partie 2, 4 novembre"
   }
 ]
