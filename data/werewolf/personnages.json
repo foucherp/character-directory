@@ -1052,7 +1052,7 @@
     ],
     "nature": "Esprit du Ver",
     "relation_avec_CJ": "Entité ayant possédé Nellie.",
-    "historique": "Un esprit sort de Nellie lors de sa purification au Caern et Marcheur sur glace le chasse. Les actes de Sasha ne doivent pas être attribués à Nellie.",
+    "historique": "Un esprit sort de Nellie lors de sa purification au Caern et Le Héron Blanc (anciennement Marcheur-sur-Glace) le chasse. Les actes de Sasha ne doivent pas être attribués à Nellie.",
     "perception_CJ": "CJ craignait de perdre Nellie lors de la purification.",
     "sources": "Journal, prologue ; bible de Nellie",
     "illustration": null
@@ -1208,5 +1208,150 @@
     "relation_avec_CJ": "CJ n’a pas rencontré Elias Voss lors de cette journée.",
     "observations": "Les affirmations rapportées par Noah ne sont pas vérifiées. Les motivations d’Elias Voss restent inconnues.",
     "sources": "Journal de campagne Partie 2, 4 novembre"
+  },
+  {
+    "nom": "Ours de l'Hiver Silencieux",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne Partie 2, 31 octobre",
+    "alias": "Ours",
+    "nature": "Esprit",
+    "historique": "Présent derrière les anciens du Caern lors du Rite du Souffle des Anciens, le 31 octobre."
+  },
+  {
+    "nom": "Ondine",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Celle-qui-Chante-à-l'Entrée",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Le Héron Blanc",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne, prologue",
+    "alias": "Marcheur-sur-Glace",
+    "historique": "Sous son ancienne appellation Marcheur-sur-Glace, intervient lors de la purification de Nellie et chasse l’esprit Sasha."
+  },
+  {
+    "nom": "Goutte",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Goutte-qui-Revient",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Gravier",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Dessous-de-Pierre",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Braise",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Braise-de-Veille",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Le Renard Gris",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Guette-les-Pas",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Fougère",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Frisson-de-Fougère",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "L'Hôtesse",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Celle-qui-Garde-la-Place",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Bavarde",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Ramasse-les-Murmures",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Miette",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Tisse-la-Mousse",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Épitaphe",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Celle-qui-Porte-les-Noms",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Dernière Larme",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Dernière-Larme",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Vieux Chêne",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Le Vieux Dos-de-Chêne",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Loup d'Automne",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Croc-de-Feuilles",
+    "observations": "Nature précise, rôle et historique à confirmer."
+  },
+  {
+    "nom": "Rafale",
+    "categories": [
+      "Entités"
+    ],
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
+    "alias": "Course-du-Vent",
+    "observations": "Nature précise, rôle et historique à confirmer."
   }
 ]
