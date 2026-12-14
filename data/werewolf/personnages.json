@@ -1052,7 +1052,7 @@
     ],
     "nature": "Esprit du Ver",
     "relation_avec_CJ": "Entité ayant possédé Nellie.",
-    "historique": "Un esprit sort de Nellie lors de sa purification au Caern et Le Héron Blanc (anciennement Marcheur-sur-Glace) le chasse. Les actes de Sasha ne doivent pas être attribués à Nellie.",
+    "historique": "Un esprit sort de Nellie lors de sa purification au Caern et Le Héron Blanc le chasse. Les actes de Sasha ne doivent pas être attribués à Nellie.",
     "perception_CJ": "CJ craignait de perdre Nellie lors de la purification.",
     "sources": "Journal, prologue ; bible de Nellie",
     "illustration": null
@@ -1225,7 +1225,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Celle-qui-Chante-à-l'Entrée",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1234,8 +1233,7 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne, prologue",
-    "alias": "Marcheur-sur-Glace",
-    "historique": "Sous son ancienne appellation Marcheur-sur-Glace, intervient lors de la purification de Nellie et chasse l’esprit Sasha."
+    "historique": "Intervient lors de la purification de Nellie et chasse l’esprit Sasha."
   },
   {
     "nom": "Goutte",
@@ -1243,7 +1241,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Goutte-qui-Revient",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1252,7 +1249,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Dessous-de-Pierre",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1261,7 +1257,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Braise-de-Veille",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1270,7 +1265,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Guette-les-Pas",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1279,7 +1273,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Frisson-de-Fougère",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1288,7 +1281,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Celle-qui-Garde-la-Place",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1297,7 +1289,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Ramasse-les-Murmures",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1306,7 +1297,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Tisse-la-Mousse",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1315,7 +1305,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Celle-qui-Porte-les-Noms",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1324,7 +1313,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Dernière-Larme",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1333,7 +1321,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Le Vieux Dos-de-Chêne",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1342,7 +1329,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Croc-de-Feuilles",
     "observations": "Nature précise, rôle et historique à confirmer."
   },
   {
@@ -1351,7 +1337,6 @@
       "Entités"
     ],
     "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "alias": "Course-du-Vent",
     "observations": "Nature précise, rôle et historique à confirmer."
   }
 ]
