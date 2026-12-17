@@ -1212,146 +1212,226 @@
   {
     "nom": "Ours de l'Hiver Silencieux",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne Partie 2, 31 octobre",
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne Partie 2, 31 octobre ; La Cour des Veilles Silencieuses, guide des joueurs, p. 1",
     "alias": "Ours",
     "nature": "Esprit",
-    "historique": "Présent derrière les anciens du Caern lors du Rite du Souffle des Anciens, le 31 octobre."
+    "historique": "Présent derrière les anciens du Caern lors du Rite du Souffle des Anciens, le 31 octobre.",
+    "role": "Gardien ancestral du Caern",
+    "observations": [
+      "Patient, protecteur et parfois obstiné, il incarne la préservation de ce qui doit survivre aux épreuves. Il protège le sanctuaire et ceux qui y trouvent refuge. Se manifeste sous la forme d’un immense ours, d’une brume bleutée ou d’une chaleur familière près du feu sacré.",
+      "Apprécie les serments honorés, l’entraide entre générations et le soin apporté au sanctuaire."
+    ]
   },
   {
     "nom": "Ondine",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 1",
+    "observations": [
+      "Présence spirituelle de la cascade. Son chant accompagne les arrivées et les départs et change parfois lorsque la quiétude des lieux est troublée.",
+      "Prendre soin de l’eau et de ses abords lui témoigne du respect."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Seuil — cascade"
   },
   {
     "nom": "Le Héron Blanc",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne, prologue",
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; journal de campagne, prologue ; La Cour des Veilles Silencieuses, guide des joueurs, p. 2",
     "historique": "Intervient lors de la purification de Nellie et chasse l’esprit Sasha.",
-    "nature": "Esprit"
+    "nature": "Esprit",
+    "role": "Gardien du Puits de Lune",
+    "observations": [
+      "Patient et exigeant, il apparaît comme un grand héron aux pattes semblant faites de glace. Veille sur la pureté du bassin sacré.",
+      "Apprécie la tranquillité de ses visiteurs."
+    ]
   },
   {
     "nom": "Goutte",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 2",
+    "observations": [
+      "Petite goutte d’eau animée qui se faufile dans les fissures de la roche. S’intéresse aux sources, aux infiltrations et aux écoulements.",
+      "Libérer un passage obstrué peut attirer sa sympathie."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Puits de Lune — écoulements"
   },
   {
     "nom": "Gravier",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 3",
+    "observations": [
+      "Blaireau d’apparence minérale, amateur de cavités paisibles et d’abris solides. Peu bavard, il communique volontiers par de légères vibrations dans la pierre.",
+      "Apprécie que l’on entretienne les lieux sans les dénaturer."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Recueil — pierre et abris"
   },
   {
     "nom": "Braise",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 2",
+    "observations": [
+      "Minuscule créature de cendres et de brindilles incandescentes, attachée aux soirées autour du feu et aux retrouvailles.",
+      "Une brindille rapportée d’un voyage peut lui être offerte."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Foyer"
   },
   {
     "nom": "Le Renard Gris",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 1",
+    "observations": [
+      "Renard curieux et volontiers impertinent, dont les empreintes persistent étrangement dans l’Umbra.",
+      "Affectionne les sentiers familiers et les passages empruntés par les animaux."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Seuil — sentiers et passages"
   },
   {
     "nom": "Fougère",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 1",
+    "observations": [
+      "Petite créature végétale particulièrement timide, qui observe les visiteurs depuis les feuillages.",
+      "Apprécie ceux qui prennent garde aux jeunes pousses sur leur passage."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Seuil — sous-bois"
   },
   {
     "nom": "L'Hôtesse",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 2",
+    "observations": [
+      "Silhouette enveloppée de couvertures, éclairée par une bougie. Incarne l’hospitalité, le confort et le respect de l’intimité.",
+      "Préparer une place pour un invité constitue une offrande appréciée."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Foyer — hospitalité"
   },
   {
     "nom": "Bavarde",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 2",
+    "observations": [
+      "Petite souris aux oreilles démesurées, passionnée par les conversations et les anecdotes du quotidien.",
+      "Raffole des histoires amusantes, mais ne les rapporte pas toujours fidèlement."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Foyer — conversations"
   },
   {
     "nom": "Miette",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 2",
+    "observations": [
+      "Minuscule insecte de feuilles, de mousse et de lichens. Discrète et délicate, elle accompagne la croissance de la végétation sur les parois du sanctuaire."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Puits de Lune — végétation"
   },
   {
     "nom": "Épitaphe",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 3",
+    "observations": [
+      "Grand cerf aux ramures ornées de rubans, de glyphes et de petites pierres gravées. Veille sur les noms des disparus et la transmission de leur histoire.",
+      "Un souvenir sincère constitue pour lui un présent précieux."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Recueil — mémoire des disparus"
   },
   {
     "nom": "Dernière Larme",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 3",
+    "observations": [
+      "Silhouette translucide dont le visage semble changer au fil des rencontres. Accompagne ceux qui traversent un deuil.",
+      "Accorde une grande importance aux souvenirs que l’on choisit de conserver."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Recueil — deuil"
   },
   {
     "nom": "Vieux Chêne",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 3",
+    "observations": [
+      "Esprit ancien portant les cicatrices de nombreuses saisons, respecté par Ours. Veille sur les arbres centenaires autant que sur les jeunes pousses."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Rempart — continuité de la forêt"
   },
   {
     "nom": "Loup d'Automne",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 3",
+    "observations": [
+      "Loup au pelage de feuilles mortes. Représente la chasse, les instincts et l’équilibre entre prédateurs et proies.",
+      "Respecte les chasseurs qui connaissent leurs besoins et méprise le gaspillage."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Rempart — chasse"
   },
   {
     "nom": "Rafale",
     "categories": [
-      "Entités"
+      "Entités",
+      "Cour des Veilles Silencieuses"
     ],
-    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026",
-    "observations": "Rôle et historique à préciser.",
-    "nature": "Esprit"
+    "sources": "Correspondance des noms communiquée par le MJ, 14 décembre 2026 ; La Cour des Veilles Silencieuses, guide des joueurs, p. 3",
+    "observations": [
+      "Faucon translucide qui parcourt les hauteurs du mont Beacon. Libre, joueur et insaisissable.",
+      "Affectionne les longues courses, les vents changeants et les voyageurs."
+    ],
+    "nature": "Esprit",
+    "role": "Esprit du Rempart — hauteurs"
   }
 ]
